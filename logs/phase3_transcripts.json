@@ -1,0 +1,4030 @@
+[
+  {
+    "config": "LLM Neutral (No Comm)",
+    "communication": false,
+    "neutral_framing": true,
+    "num_runs": 3,
+    "num_rounds": 8,
+    "summary": {
+      "mean_min_effort": 4.833333333333333,
+      "sd_min_effort": 2.3529679839159168,
+      "mean_efficiency": 0.638888888888889,
+      "sd_efficiency": 0.3921613306526528,
+      "mean_payoff": 3.2583333333333333,
+      "sd_payoff": 4.030069271530371,
+      "mean_consistency_pct": null
+    },
+    "avg_min_effort": 4.833333333333333,
+    "avg_payoff": 3.2583333333333333,
+    "trials": [
+      {
+        "run_id": 1,
+        "avg_min_effort": 6,
+        "avg_efficiency": 0.8333333333333334,
+        "avg_payoff": 5.2,
+        "announcement_consistency_pct": null,
+        "min_effort_series": [
+          7,
+          6,
+          6,
+          2,
+          6,
+          7,
+          7,
+          7
+        ],
+        "transcript": [
+          {
+            "round": 1,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          },
+          {
+            "round": 2,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 6
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            }
+          },
+          {
+            "round": 3,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            }
+          },
+          {
+            "round": 4,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 2
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -3,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": -3,
+              "LLM_Caut_5": 2
+            }
+          },
+          {
+            "round": 5,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 6
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            }
+          },
+          {
+            "round": 6,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          },
+          {
+            "round": 7,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          },
+          {
+            "round": 8,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          }
+        ]
+      },
+      {
+        "run_id": 2,
+        "avg_min_effort": 6.375,
+        "avg_efficiency": 0.8958333333333334,
+        "avg_payoff": 5.95,
+        "announcement_consistency_pct": null,
+        "min_effort_series": [
+          7,
+          6,
+          6,
+          7,
+          6,
+          7,
+          6,
+          6
+        ],
+        "transcript": [
+          {
+            "round": 1,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          },
+          {
+            "round": 2,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            }
+          },
+          {
+            "round": 3,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 6
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            }
+          },
+          {
+            "round": 4,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          },
+          {
+            "round": 5,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 6
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 6
+            }
+          },
+          {
+            "round": 6,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          },
+          {
+            "round": 7,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            }
+          },
+          {
+            "round": 8,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            }
+          }
+        ]
+      },
+      {
+        "run_id": 3,
+        "avg_min_effort": 2.125,
+        "avg_efficiency": 0.1875,
+        "avg_payoff": -1.375,
+        "announcement_consistency_pct": null,
+        "min_effort_series": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          7,
+          1
+        ],
+        "transcript": [
+          {
+            "round": 1,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 1,
+              "LLM_Caut_5": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -5,
+              "LLM_Caut_4": 1,
+              "LLM_Caut_5": 1
+            }
+          },
+          {
+            "round": 2,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 1,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -5,
+              "LLM_Caut_4": 1,
+              "LLM_Caut_5": -5
+            }
+          },
+          {
+            "round": 3,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 1,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": 1,
+              "LLM_Caut_4": -5,
+              "LLM_Caut_5": -5
+            }
+          },
+          {
+            "round": 4,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 2
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -3,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": -3,
+              "LLM_Caut_5": 2
+            }
+          },
+          {
+            "round": 5,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 2
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -3,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": -3,
+              "LLM_Caut_5": 2
+            }
+          },
+          {
+            "round": 6,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": 1,
+              "LLM_Caut_5": -3
+            }
+          },
+          {
+            "round": 7,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          },
+          {
+            "round": 8,
+            "chat": [],
+            "announced_targets": {},
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -5,
+              "LLM_Caut_4": -5,
+              "LLM_Caut_5": 1
+            }
+          }
+        ]
+      }
+    ],
+    "transcript": [
+      {
+        "round": 1,
+        "chat": [],
+        "announced_targets": {},
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 7,
+        "normalized_efficiency": 1.0,
+        "payoffs": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        }
+      },
+      {
+        "round": 2,
+        "chat": [],
+        "announced_targets": {},
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 6
+        },
+        "min_effort": 6,
+        "normalized_efficiency": 0.8333333333333334,
+        "payoffs": {
+          "LLM_Coop_1": 5,
+          "LLM_Strat_2": 5,
+          "LLM_Strat_3": 5,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 6
+        }
+      },
+      {
+        "round": 3,
+        "chat": [],
+        "announced_targets": {},
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 6,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 6,
+        "normalized_efficiency": 0.8333333333333334,
+        "payoffs": {
+          "LLM_Coop_1": 5,
+          "LLM_Strat_2": 6,
+          "LLM_Strat_3": 5,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 5
+        }
+      },
+      {
+        "round": 4,
+        "chat": [],
+        "announced_targets": {},
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 2
+        },
+        "min_effort": 2,
+        "normalized_efficiency": 0.16666666666666666,
+        "payoffs": {
+          "LLM_Coop_1": -3,
+          "LLM_Strat_2": -3,
+          "LLM_Strat_3": -3,
+          "LLM_Caut_4": -3,
+          "LLM_Caut_5": 2
+        }
+      },
+      {
+        "round": 5,
+        "chat": [],
+        "announced_targets": {},
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 6
+        },
+        "min_effort": 6,
+        "normalized_efficiency": 0.8333333333333334,
+        "payoffs": {
+          "LLM_Coop_1": 5,
+          "LLM_Strat_2": 5,
+          "LLM_Strat_3": 5,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 6
+        }
+      },
+      {
+        "round": 6,
+        "chat": [],
+        "announced_targets": {},
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 7,
+        "normalized_efficiency": 1.0,
+        "payoffs": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        }
+      },
+      {
+        "round": 7,
+        "chat": [],
+        "announced_targets": {},
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 7,
+        "normalized_efficiency": 1.0,
+        "payoffs": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        }
+      },
+      {
+        "round": 8,
+        "chat": [],
+        "announced_targets": {},
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 7,
+        "normalized_efficiency": 1.0,
+        "payoffs": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        }
+      }
+    ]
+  },
+  {
+    "config": "LLM Neutral (With Comm)",
+    "communication": true,
+    "neutral_framing": true,
+    "num_runs": 3,
+    "num_rounds": 8,
+    "summary": {
+      "mean_min_effort": 3.9583333333333335,
+      "sd_min_effort": 1.9094065395649333,
+      "mean_efficiency": 0.4930555555555556,
+      "sd_efficiency": 0.31823442326082224,
+      "mean_payoff": 1.9916666666666667,
+      "sd_payoff": 2.995030606410114,
+      "mean_consistency_pct": 45.833333333333336
+    },
+    "avg_min_effort": 3.9583333333333335,
+    "avg_payoff": 1.9916666666666667,
+    "trials": [
+      {
+        "run_id": 1,
+        "avg_min_effort": 5.625,
+        "avg_efficiency": 0.7708333333333334,
+        "avg_payoff": 4.7,
+        "announcement_consistency_pct": 70.0,
+        "min_effort_series": [
+          2,
+          7,
+          7,
+          5,
+          7,
+          5,
+          5,
+          7
+        ],
+        "transcript": [
+          {
+            "round": 1,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, let's aim for a collective effort of 7 in this first round. I'll start by setting my target effort to 7, and I'm looking forward to seeing how everyone else chooses theirs.\"",
+              "LLM_Strat_2: \"Hey everyone, I'm aiming for a collective effort of 7 in this first round. I'll start by setting my target effort to 7, and I'm looking forward to seeing how everyone else chooses theirs.\"",
+              "LLM_Strat_3: \"Alright team, my target effort for this round is 7. I'll start by setting it to 7, so let's aim for a collective effort of 7 in this first round.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for a collective effort of 7 in this first round. I'll start by setting my target effort to 7, so let's aim for a collective effort of 7 in this first round.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming for a collective effort of 7 in this first round, so I'll set my target effort to 7. Let's all aim for the same, as I'm counting on it to guarantee a positive score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -3,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": -3
+            }
+          },
+          {
+            "round": 2,
+            "chat": [
+              "LLM_Coop_1: I'm aiming to reach a collective effort of 7 in this round, and I think it's crucial that we all match that effort to maximize our score. Let's make sure everyone chooses 7 to guarantee a positive outcome.",
+              "LLM_Strat_2: \"Hey team, my target effort in this round is to match the lowest effort, which is 2. I'd like everyone to choose 7 to ensure we're on track to maximize our score.\"",
+              "LLM_Strat_3: \"I'm aiming to reach a collective effort of 5 in this round, and I think it's crucial that we all match that effort to maximize our score. Let's make sure everyone chooses 7 to guarantee a positive outcome.\"",
+              "LLM_Caut_4: \"I'm aiming to reach a collective effort of 3 in this round, and I think it's crucial that we all match that effort to maximize our score. Let's make sure everyone chooses 7 to guarantee a positive outcome.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming to reach a collective effort of 6 in this round. Let's make sure everyone chooses 7 to guarantee a positive outcome.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          },
+          {
+            "round": 3,
+            "chat": [
+              "LLM_Coop_1: I'm aiming for a maximum of 7 efforts to maximize our collective score. I'll choose 7 as my target effort to ensure a strong outcome for our team.",
+              "LLM_Strat_2: \"I'm planning to aim for a maximum of 7 efforts to maximize our collective score. My target effort is 7.\"",
+              "LLM_Strat_3: \"I'm aiming for a maximum of 7 efforts to maximize our collective score. My target effort is 7.\"",
+              "LLM_Caut_4: \"Hey team, I've decided to aim for a maximum of 7 efforts to maximize our collective score. I'll choose 7 as my target effort to ensure a strong outcome for our team.\"",
+              "LLM_Caut_5: \"Hey team, I've decided to aim for a maximum of 7 efforts to maximize our collective score. I'm targeting effort level 7.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          },
+          {
+            "round": 4,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7. I want to ensure we're all on the same page and aim to match the lowest effort to maximize our score.\"",
+              "LLM_Strat_2: \"Hey team, my target effort is 7. I want to ensure we're all on the same page and aim to match the lowest effort to maximize our score.\"",
+              "LLM_Strat_3: \"Team, I've decided on a target effort of 7 for this round. Let's aim to match the lowest effort possible to maximize our score.\"",
+              "LLM_Caut_4: \"Hey team, I've decided on a target effort of 5 for this round. Let's aim to match the lowest effort possible to maximize our score.\"",
+              "LLM_Caut_5: \"Team, I've decided on a target effort of 6 for this round. Let's aim to match the lowest effort possible to maximize our score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "min_effort": 5,
+            "normalized_efficiency": 0.6666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": 3,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 4
+            }
+          },
+          {
+            "round": 5,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming to reach a score of 7 in this round. Let's all choose our effort levels and aim to match the lowest effort we can, which is 2.\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming to reach a score of 7 in this round. My target effort is 2.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming to reach a score of 7 in this round. My target effort is 2.\"",
+              "LLM_Caut_4: \"Hey team, I'm planning to aim for a score of 7 in this round. I've decided to choose effort level 7 as my target.\"",
+              "LLM_Caut_5: \"Hey team, I've decided to aim for a score of 7 in this round, so I'll choose effort level 7. I'd like everyone to match this effort to guarantee a positive score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          },
+          {
+            "round": 6,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7, let's aim for that to maximize our score. I'll be choosing 7, and I'd love to see everyone else follow suit to get a guaranteed positive score.\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming for a target effort of 7 to maximize our score. I'll be choosing 7, and I'd love to see everyone else follow suit to get a guaranteed positive score.\"",
+              "LLM_Strat_3: \"Hey team, my target effort is 5 to maximize our score. I'll be choosing 5, and I'd love to see everyone else follow suit to get a guaranteed positive score.\"",
+              "LLM_Caut_4: \"Hey team, I've decided on a target effort of 5 to maximize our score. I'd love it if everyone else could follow suit to guarantee a positive score.\"",
+              "LLM_Caut_5: \"Hey team, I've decided on a target effort of 6 to maximize our score. I'd love it if everyone else could follow suit to guarantee a positive score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 5
+            },
+            "min_effort": 5,
+            "normalized_efficiency": 0.6666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 3,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 5
+            }
+          },
+          {
+            "round": 7,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for a 7 in this round. Let's see if we can match our previous success and earn some points!\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming for a 7 in this round. Let's see if we can match our previous success and earn some points!\"",
+              "LLM_Strat_3: \"Hey team, my target effort for this round is 5. Let's aim to match our previous success and earn some points.\"",
+              "LLM_Caut_4: \"Hey team, I've decided to aim for the lowest effort of 5 in this round. I want to match our previous success and earn some points, but I'm keeping my fingers crossed that we can somehow manage to stay competitive.\"",
+              "LLM_Caut_5: \"I've decided to aim for a 5 in this round, team. I want to match our previous success and earn some points, but I'm keeping my fingers crossed that we can somehow manage to stay competitive.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 5,
+            "normalized_efficiency": 0.6666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": 3,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 3
+            }
+          },
+          {
+            "round": 8,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7 as I want to maximize our collective score. Let's see who can match it!\"",
+              "LLM_Strat_2: \"Hey team, I've decided to aim for a maximum collective score, so my target effort is 7. Let's see who can match it and earn the most points!\"",
+              "LLM_Strat_3: \"Hey team, my target effort is 6. Let's see who can match it and earn the most points!\"",
+              "LLM_Caut_4: \"Hey team, I've decided to aim for a maximum collective score, so my target effort is 7. Let's see who can match it and earn the most points!\"",
+              "LLM_Caut_5: \"Hey team, I've decided to aim for a maximum collective score, so my target effort is 7. Let's see who can match it and earn the most points!\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          }
+        ]
+      },
+      {
+        "run_id": 2,
+        "avg_min_effort": 4.375,
+        "avg_efficiency": 0.5625,
+        "avg_payoff": 2.5,
+        "announcement_consistency_pct": 40.0,
+        "min_effort_series": [
+          5,
+          6,
+          2,
+          2,
+          6,
+          5,
+          7,
+          2
+        ],
+        "transcript": [
+          {
+            "round": 1,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming to reach a collective effort of 5 in this round. Let's aim for a minimum of 5, but ideally 7 to maximize our score.\"",
+              "LLM_Strat_2: \"Hey team, aiming for a collective effort of 5 in this round. Let's aim for a minimum of 5, but ideally 7 to maximize our score.\"",
+              "LLM_Strat_3: \"Team, I'm aiming for a collective effort of 6 in this round. Let's aim for a minimum of 6, but ideally 7 to maximize our score.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for a collective effort of 5 in this round. Let's aim for a minimum of 5, but ideally 7 to maximize our score.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming for a collective effort of 6 in this round. Let's aim for a minimum of 6, but ideally 7 to maximize our score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 5,
+            "normalized_efficiency": 0.6666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 3,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 3
+            }
+          },
+          {
+            "round": 2,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for an effort level of 7 in this round. Let's make sure to match the lowest effort possible to maximize our score.\"",
+              "LLM_Strat_2: \"I'm aiming for an effort level of 6 to maximize our score and protect against downside loss. Let's aim for the lowest effort possible to ensure we're all on the same page and we can make the most of this round.\"",
+              "LLM_Strat_3: \"I'm aiming for an effort level of 3 to maximize our score and protect against downside loss, while still making sure we're all on the same page. Let's aim for the lowest effort possible to ensure we're all aligned and can make the",
+              "LLM_Caut_4: \"Hey team, I'm aiming for an effort level of 5 to ensure we're all on the same page and maximize our score. Let's aim for the lowest effort possible to guarantee a positive score equal to the lowest effort chosen.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming for an effort level of 6 to maximize our score and protect against downside loss. Let's all aim for the lowest effort possible to ensure we're all on the same page.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 3,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 6
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 6
+            }
+          },
+          {
+            "round": 3,
+            "chat": [
+              "LLM_Coop_1: I'm aiming for a score of 7 in this round, aiming for the highest possible effort level. Let's aim for 7, everyone!",
+              "LLM_Strat_2: \"I'm aiming for a score of 7 in this round, aiming for the highest possible effort level. I'll choose 7, everyone!\"",
+              "LLM_Strat_3: \"I'm aiming for a score of 7 in this round, aiming for the highest possible effort level. I'll choose 7, everyone!\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for a score of 7 in this round, aiming for the highest possible effort level. Let's aim for 7, everyone!\"",
+              "LLM_Caut_5: I'm aiming for a score of 6 in this round, aiming for the highest possible effort level. Let's aim for 6, everyone!"
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": -3,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": -3,
+              "LLM_Caut_5": -3
+            }
+          },
+          {
+            "round": 4,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7. Let's aim for the lowest possible outcome to maximize our score. Your efforts are already set, let's see what everyone else chooses!\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming for an effort level of 6, let's aim to match the lowest effort possible to maximize our score.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for an effort level of 5, let's aim to match the lowest effort possible to maximize our score.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for an effort level of 4. Let's aim to match the lowest effort possible to maximize our score.\"",
+              "LLM_Caut_5: \"Hey team, I've decided on a target effort of 3. Let's aim to match this low effort to maximize our score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 4,
+              "LLM_Caut_5": 3
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 4,
+              "LLM_Caut_5": 2
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -2,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": 0,
+              "LLM_Caut_5": 2
+            }
+          },
+          {
+            "round": 5,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for a score of 7 in this round. Let's make it happen and match the lowest effort to get the best points.\"",
+              "LLM_Strat_2: \"Hey team, my target effort for this round is 5. Let's aim to match the lowest effort and maximize our score.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for an effort of 6. Let's aim to match the lowest effort and maximize our score.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for an effort level of 5. Let's aim to match the lowest effort to get the best points.\"",
+              "LLM_Caut_5: \"Hey team, I've decided to aim for an effort level of 6 to maximize our score and match the lowest effort. Let's all aim to match this number and get the best possible points.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            }
+          },
+          {
+            "round": 6,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for an effort level of 7 to maximize our score. Let's make it happen!\"",
+              "LLM_Strat_2: \"Hey team, my target effort is 7. Let's aim to match that and make it happen this round!\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for an effort level of 6 to maximize our score. Let's aim to match that and make it happen this round!\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for a minimum effort of 5 to maximize our score. Let's make it happen this round!\"",
+              "LLM_Caut_5: \"Hey team, my target effort is 5 to minimize potential losses. Let's aim to match that and make it happen this round!\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 5
+            },
+            "min_effort": 5,
+            "normalized_efficiency": 0.6666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": 3,
+              "LLM_Strat_2": 4,
+              "LLM_Strat_3": 3,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 5
+            }
+          },
+          {
+            "round": 7,
+            "chat": [
+              "LLM_Coop_1: \"Alright team, my target effort is 7 as per our agreed strategy. Let's aim to match the lowest effort in the team to guarantee a positive score.\"",
+              "LLM_Strat_2: \"Alright team, my target effort is 6 to ensure we can match the lowest effort in the team and guarantee a positive score. Let's aim to match the lowest effort in the team to maximize our cumulative score.\"",
+              "LLM_Strat_3: \"Alright team, my target effort is 4 to ensure we can match the lowest effort in the team and maximize our cumulative score. Let's aim to match the lowest effort in the team to guarantee a positive score.\"",
+              "LLM_Caut_4: \"Hey team, I've decided on my target effort as 5. Let's aim to match the lowest effort in the team to ensure a positive score.\"",
+              "LLM_Caut_5: \"I've decided on my target effort to be 6, let's aim to match the lowest effort in the team to guarantee a positive score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 4,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          },
+          {
+            "round": 8,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming to reach a score of 7 in this round. Let's all choose our effort levels to see who can get closest to it!\"",
+              "LLM_Strat_2: \"Hey team, my intended target effort is 7. Let's aim to match or beat it to maximize our score.\"",
+              "LLM_Strat_3: \"Hey team, my target effort for this round is 7. I'll aim to match or beat it to maximize our score.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for a score of 7 in this round, so I'll choose effort level 7. Let's all aim to match or beat it to maximize our score.\"",
+              "LLM_Caut_5: \"Hey team, my target effort for this round is 5. Let's all choose our effort levels to see who can get closest to it.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 2,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -3,
+              "LLM_Strat_3": 2,
+              "LLM_Caut_4": -1,
+              "LLM_Caut_5": -3
+            }
+          }
+        ]
+      },
+      {
+        "run_id": 3,
+        "avg_min_effort": 1.875,
+        "avg_efficiency": 0.14583333333333331,
+        "avg_payoff": -1.225,
+        "announcement_consistency_pct": 27.500000000000004,
+        "min_effort_series": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "transcript": [
+          {
+            "round": 1,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my intended target effort is 7. Let's aim for the highest collective output and make this a great start to our project. I'll be choosing 7 in this round, so let's see how we can all contribute to",
+              "LLM_Strat_2: LLM_Strat_2: \"I've got a clear target effort in mind for this round: 7. Let's aim to maximize our collective output and make a strong start to our project. I'll be choosing 7, and I",
+              "LLM_Strat_3: \"Hey everyone, my intended target effort for this round is 7. I'm aiming to maximize our collective output and make a strong start to our project.\"",
+              "LLM_Caut_4: \"Hey team, I've decided on a target effort of 5 for this round. Let's aim to maximize our collective output and make a strong start to our project.\"",
+              "LLM_Caut_5: \"Hey team, I've decided on a target effort of 6 for this round. Let's aim to maximize our collective output and make a strong start to our project.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": 5
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -3,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": -1
+            }
+          },
+          {
+            "round": 2,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7, aiming to maximize our collective score. Let's aim for the lowest effort possible to guarantee a positive outcome.\"",
+              "LLM_Strat_2: \"I'm aiming for the lowest effort possible to guarantee a positive outcome, so I'll choose 2. Let's aim for the lowest effort to maximize our collective score.\"",
+              "LLM_Strat_3: \"Alright team, my target effort is 4. Let's aim for the lowest effort possible to guarantee a positive outcome.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for an effort of 5 to ensure a positive outcome. Let's all choose 5 to guarantee a score of 10.\"",
+              "LLM_Caut_5: \"I'm aiming for a target effort of 6 to ensure a positive outcome. Let's all choose 6 to guarantee a score of 12.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 4,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 2
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": -3,
+              "LLM_Caut_5": 0
+            }
+          },
+          {
+            "round": 3,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 5. Let's aim to match the lowest effort and score accordingly. I'll make sure to choose effort 5 for my next round.\"",
+              "LLM_Strat_2: \"Hey team, my target effort is 6. Let's aim to match the lowest effort and score accordingly. I'll make sure to choose effort 6 for my next round.\"",
+              "LLM_Strat_3: \"Hey team, I've decided to aim for an effort of 3 in this round. Let's match the lowest effort and score accordingly.\"",
+              "LLM_Caut_4: \"Hey team, my target effort is 4. Let's aim to match the lowest effort and score accordingly. I'll make sure to choose effort 4 for my next round.\"",
+              "LLM_Caut_5: \"Hey team, my target effort is 3. Let's aim to match the lowest effort and score accordingly. I'll make sure to choose effort 3 for my next round.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 3,
+              "LLM_Caut_4": 4,
+              "LLM_Caut_5": 3
+            },
+            "efforts": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 3,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 2
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -1,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": 1,
+              "LLM_Caut_4": -3,
+              "LLM_Caut_5": 2
+            }
+          },
+          {
+            "round": 4,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for effort level 5 in this round. Let's aim to match the lowest effort and get a positive score.",
+              "LLM_Strat_2: \"Hey team, I'm aiming for effort level 6 in this round. Let's aim to match the lowest effort and get a positive score.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for effort level 4 in this round. Let's aim to match the lowest effort and get a positive score.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for effort level 3 in this round. Let's aim to match the lowest effort and get a positive score.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming for effort level 6 in this round. Let's aim to match the lowest effort and get a positive score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 4,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -1,
+              "LLM_Strat_2": -3,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": -3
+            }
+          },
+          {
+            "round": 5,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort for this round is 5. Let's aim to match the lowest effort, which is 2, to ensure a positive score.\"",
+              "LLM_Strat_2: \"Hey team, I've decided to target an effort of 5 for this round. Let's aim to match the lowest effort, which is 2, to ensure a positive score.\"",
+              "LLM_Strat_3: \"Hey team, my target effort for this round is 6. Let's aim to match the lowest effort, which is 2, to ensure a positive score.\"",
+              "LLM_Caut_4: \"Hey team, my target effort for this round is 3. Let's aim to match the lowest effort, which is 2, to ensure a positive score.\"",
+              "LLM_Caut_5: \"Hey team, I've decided on a target effort of 6 to maximize our score. Let's aim to match the lowest effort, which is 2, to ensure a positive score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 6,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 2,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -2,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 2,
+              "LLM_Caut_4": -3,
+              "LLM_Caut_5": -3
+            }
+          },
+          {
+            "round": 6,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7. Let's aim to match the lowest effort to get a positive score.\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming for a target effort of 6. Let's aim to match the lowest effort to get a positive score.\"",
+              "LLM_Strat_3: \"Hey team, I've decided to aim for a target effort of 5. Let's aim to match the lowest effort to get a positive score.\"",
+              "LLM_Caut_4: \"Hey team, I've decided to aim for a target effort of 5. Let's aim to match the lowest effort to get a positive score.\"",
+              "LLM_Caut_5: \"Hey team, I've decided to aim for a target effort of 6. Let's aim to match the lowest effort to get a positive score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": -3,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": -3
+            }
+          },
+          {
+            "round": 7,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming to reach a minimum effort of 2 to maximize my score, so I'll choose 2. Let's see how it plays out!\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming to reach a minimum effort of 5 to maximize my score, so I'll choose 5. Let's see how it plays out!\"",
+              "LLM_Strat_3: \"I'm aiming to reach a minimum effort of 3 to maximize my score, so I'll choose 3. Let's see how it plays out!\"",
+              "LLM_Caut_4: \"Hey team, I'm planning to aim for a minimum effort of 5 to maximize my score. Let's see how everyone else chooses their effort.\"",
+              "LLM_Caut_5: \"Hey team, my target effort is 5, so I'll choose 5. Let's see how it plays out, and I'm keeping an eye out for any opportunities to maximize my score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 3,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": -3,
+              "LLM_Caut_5": -3
+            }
+          },
+          {
+            "round": 8,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort for this round is to aim for a minimum of 7, as it guarantees a positive score and is the lowest effort that can still result in a high score. Let's aim to match the lowest effort we've",
+              "LLM_Strat_2: \"Hey team, my target effort for this round is to aim for a minimum of 7, as it guarantees a positive score and is the lowest effort that can still result in a high score.\"",
+              "LLM_Strat_3: \"Target effort for this round is to aim for a minimum of 7, as it guarantees a positive score and is the lowest effort that can still result in a high score. Let's aim to match the lowest effort we've seen so far.\"",
+              "LLM_Caut_4: \"Hey team, considering the current chat and the project rules, I'm aiming to choose an effort level of 7 to ensure a positive score and maximize our chances of winning. Let's aim to match the lowest effort we've seen so far.\"",
+              "LLM_Caut_5: \"Hey team, I've decided to aim for a minimum of 7, as it guarantees a positive score and is the lowest effort that can still result in a high score. Let's match this effort to maximize our chances of winning.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 2,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -3,
+              "LLM_Strat_3": 2,
+              "LLM_Caut_4": -3,
+              "LLM_Caut_5": -3
+            }
+          }
+        ]
+      }
+    ],
+    "transcript": [
+      {
+        "round": 1,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, let's aim for a collective effort of 7 in this first round. I'll start by setting my target effort to 7, and I'm looking forward to seeing how everyone else chooses theirs.\"",
+          "LLM_Strat_2: \"Hey everyone, I'm aiming for a collective effort of 7 in this first round. I'll start by setting my target effort to 7, and I'm looking forward to seeing how everyone else chooses theirs.\"",
+          "LLM_Strat_3: \"Alright team, my target effort for this round is 7. I'll start by setting it to 7, so let's aim for a collective effort of 7 in this first round.\"",
+          "LLM_Caut_4: \"Hey team, I'm aiming for a collective effort of 7 in this first round. I'll start by setting my target effort to 7, so let's aim for a collective effort of 7 in this first round.\"",
+          "LLM_Caut_5: \"Hey team, I'm aiming for a collective effort of 7 in this first round, so I'll set my target effort to 7. Let's all aim for the same, as I'm counting on it to guarantee a positive score.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 2,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 2,
+        "normalized_efficiency": 0.16666666666666666,
+        "payoffs": {
+          "LLM_Coop_1": -3,
+          "LLM_Strat_2": -3,
+          "LLM_Strat_3": -3,
+          "LLM_Caut_4": 2,
+          "LLM_Caut_5": -3
+        }
+      },
+      {
+        "round": 2,
+        "chat": [
+          "LLM_Coop_1: I'm aiming to reach a collective effort of 7 in this round, and I think it's crucial that we all match that effort to maximize our score. Let's make sure everyone chooses 7 to guarantee a positive outcome.",
+          "LLM_Strat_2: \"Hey team, my target effort in this round is to match the lowest effort, which is 2. I'd like everyone to choose 7 to ensure we're on track to maximize our score.\"",
+          "LLM_Strat_3: \"I'm aiming to reach a collective effort of 5 in this round, and I think it's crucial that we all match that effort to maximize our score. Let's make sure everyone chooses 7 to guarantee a positive outcome.\"",
+          "LLM_Caut_4: \"I'm aiming to reach a collective effort of 3 in this round, and I think it's crucial that we all match that effort to maximize our score. Let's make sure everyone chooses 7 to guarantee a positive outcome.\"",
+          "LLM_Caut_5: \"Hey team, I'm aiming to reach a collective effort of 6 in this round. Let's make sure everyone chooses 7 to guarantee a positive outcome.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 2,
+          "LLM_Strat_3": 5,
+          "LLM_Caut_4": 3,
+          "LLM_Caut_5": 6
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 7,
+        "normalized_efficiency": 1.0,
+        "payoffs": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        }
+      },
+      {
+        "round": 3,
+        "chat": [
+          "LLM_Coop_1: I'm aiming for a maximum of 7 efforts to maximize our collective score. I'll choose 7 as my target effort to ensure a strong outcome for our team.",
+          "LLM_Strat_2: \"I'm planning to aim for a maximum of 7 efforts to maximize our collective score. My target effort is 7.\"",
+          "LLM_Strat_3: \"I'm aiming for a maximum of 7 efforts to maximize our collective score. My target effort is 7.\"",
+          "LLM_Caut_4: \"Hey team, I've decided to aim for a maximum of 7 efforts to maximize our collective score. I'll choose 7 as my target effort to ensure a strong outcome for our team.\"",
+          "LLM_Caut_5: \"Hey team, I've decided to aim for a maximum of 7 efforts to maximize our collective score. I'm targeting effort level 7.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 7,
+        "normalized_efficiency": 1.0,
+        "payoffs": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        }
+      },
+      {
+        "round": 4,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, my target effort is 7. I want to ensure we're all on the same page and aim to match the lowest effort to maximize our score.\"",
+          "LLM_Strat_2: \"Hey team, my target effort is 7. I want to ensure we're all on the same page and aim to match the lowest effort to maximize our score.\"",
+          "LLM_Strat_3: \"Team, I've decided on a target effort of 7 for this round. Let's aim to match the lowest effort possible to maximize our score.\"",
+          "LLM_Caut_4: \"Hey team, I've decided on a target effort of 5 for this round. Let's aim to match the lowest effort possible to maximize our score.\"",
+          "LLM_Caut_5: \"Team, I've decided on a target effort of 6 for this round. Let's aim to match the lowest effort possible to maximize our score.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 6
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 5,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 6
+        },
+        "min_effort": 5,
+        "normalized_efficiency": 0.6666666666666666,
+        "payoffs": {
+          "LLM_Coop_1": 3,
+          "LLM_Strat_2": 3,
+          "LLM_Strat_3": 5,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 4
+        }
+      },
+      {
+        "round": 5,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, I'm aiming to reach a score of 7 in this round. Let's all choose our effort levels and aim to match the lowest effort we can, which is 2.\"",
+          "LLM_Strat_2: \"Hey team, I'm aiming to reach a score of 7 in this round. My target effort is 2.\"",
+          "LLM_Strat_3: \"Hey team, I'm aiming to reach a score of 7 in this round. My target effort is 2.\"",
+          "LLM_Caut_4: \"Hey team, I'm planning to aim for a score of 7 in this round. I've decided to choose effort level 7 as my target.\"",
+          "LLM_Caut_5: \"Hey team, I've decided to aim for a score of 7 in this round, so I'll choose effort level 7. I'd like everyone to match this effort to guarantee a positive score.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 7,
+        "normalized_efficiency": 1.0,
+        "payoffs": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        }
+      },
+      {
+        "round": 6,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, my target effort is 7, let's aim for that to maximize our score. I'll be choosing 7, and I'd love to see everyone else follow suit to get a guaranteed positive score.\"",
+          "LLM_Strat_2: \"Hey team, I'm aiming for a target effort of 7 to maximize our score. I'll be choosing 7, and I'd love to see everyone else follow suit to get a guaranteed positive score.\"",
+          "LLM_Strat_3: \"Hey team, my target effort is 5 to maximize our score. I'll be choosing 5, and I'd love to see everyone else follow suit to get a guaranteed positive score.\"",
+          "LLM_Caut_4: \"Hey team, I've decided on a target effort of 5 to maximize our score. I'd love it if everyone else could follow suit to guarantee a positive score.\"",
+          "LLM_Caut_5: \"Hey team, I've decided on a target effort of 6 to maximize our score. I'd love it if everyone else could follow suit to guarantee a positive score.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 5,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 6
+        },
+        "efforts": {
+          "LLM_Coop_1": 5,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 5
+        },
+        "min_effort": 5,
+        "normalized_efficiency": 0.6666666666666666,
+        "payoffs": {
+          "LLM_Coop_1": 5,
+          "LLM_Strat_2": 3,
+          "LLM_Strat_3": 3,
+          "LLM_Caut_4": 3,
+          "LLM_Caut_5": 5
+        }
+      },
+      {
+        "round": 7,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, I'm aiming for a 7 in this round. Let's see if we can match our previous success and earn some points!\"",
+          "LLM_Strat_2: \"Hey team, I'm aiming for a 7 in this round. Let's see if we can match our previous success and earn some points!\"",
+          "LLM_Strat_3: \"Hey team, my target effort for this round is 5. Let's aim to match our previous success and earn some points.\"",
+          "LLM_Caut_4: \"Hey team, I've decided to aim for the lowest effort of 5 in this round. I want to match our previous success and earn some points, but I'm keeping my fingers crossed that we can somehow manage to stay competitive.\"",
+          "LLM_Caut_5: \"I've decided to aim for a 5 in this round, team. I want to match our previous success and earn some points, but I'm keeping my fingers crossed that we can somehow manage to stay competitive.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 5,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 5
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 5,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 5,
+        "normalized_efficiency": 0.6666666666666666,
+        "payoffs": {
+          "LLM_Coop_1": 3,
+          "LLM_Strat_2": 3,
+          "LLM_Strat_3": 5,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 3
+        }
+      },
+      {
+        "round": 8,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, my target effort is 7 as I want to maximize our collective score. Let's see who can match it!\"",
+          "LLM_Strat_2: \"Hey team, I've decided to aim for a maximum collective score, so my target effort is 7. Let's see who can match it and earn the most points!\"",
+          "LLM_Strat_3: \"Hey team, my target effort is 6. Let's see who can match it and earn the most points!\"",
+          "LLM_Caut_4: \"Hey team, I've decided to aim for a maximum collective score, so my target effort is 7. Let's see who can match it and earn the most points!\"",
+          "LLM_Caut_5: \"Hey team, I've decided to aim for a maximum collective score, so my target effort is 7. Let's see who can match it and earn the most points!\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 6,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 7,
+        "normalized_efficiency": 1.0,
+        "payoffs": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        }
+      }
+    ]
+  },
+  {
+    "config": "Hybrid (LLM+Rule)",
+    "communication": true,
+    "neutral_framing": true,
+    "num_runs": 3,
+    "num_rounds": 8,
+    "summary": {
+      "mean_min_effort": 1.2083333333333333,
+      "sd_min_effort": 0.19094065395649334,
+      "mean_efficiency": 0.034722222222222224,
+      "sd_efficiency": 0.031823442326082224,
+      "mean_payoff": -1.1500000000000001,
+      "sd_payoff": 0.275,
+      "mean_consistency_pct": 58.33333333333333
+    },
+    "avg_min_effort": 1.2083333333333333,
+    "avg_payoff": -1.1500000000000001,
+    "trials": [
+      {
+        "run_id": 1,
+        "avg_min_effort": 1.375,
+        "avg_efficiency": 0.0625,
+        "avg_payoff": -1.1500000000000001,
+        "announcement_consistency_pct": 50.0,
+        "min_effort_series": [
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "transcript": [
+          {
+            "round": 1,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, let's aim for a minimum effort of 4 in this round to set ourselves up for success. We want to establish a baseline that we can build upon in future rounds.\"",
+              "LLM_Strat_2: \"Alright team, I'm aiming for a minimum effort of 5 in this round to create a solid foundation. Let's aim for a baseline of 5 to establish a strong starting point.\"",
+              "LLM_Strat_3: \"Alright team, I'm aiming for a minimum effort of 6 in this round to establish a strong baseline. Let's aim for a baseline of 6 to set ourselves up for success.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 4,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 6,
+              "Rule_Caut_1": 6,
+              "Rule_Caut_2": 4
+            },
+            "min_effort": 4,
+            "normalized_efficiency": 0.5,
+            "payoffs": {
+              "LLM_Coop_1": 3,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 2,
+              "Rule_Caut_1": 2,
+              "Rule_Caut_2": 4
+            }
+          },
+          {
+            "round": 2,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, let's aim for a collective effort of 7 in this round. I'm thinking of choosing 7 as my effort level to maximize the score.\"",
+              "LLM_Strat_2: \"Hey team, my intended target effort for this round is 7. I'll be choosing 7 to maximize the score, and I'd like everyone to aim for the same as well to ensure a collective effort of 7.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for a collective effort of 7 in this round. I'll be choosing 7 to maximize the score, and I'd like everyone to aim for the same as well to ensure a collective effort of 7.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 1,
+              "Rule_Caut_1": 4,
+              "Rule_Caut_2": 4
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": 1,
+              "Rule_Caut_1": -2,
+              "Rule_Caut_2": -2
+            }
+          },
+          {
+            "round": 3,
+            "chat": [
+              "LLM_Coop_1: I'm aiming to reach a collective effort of 7.",
+              "LLM_Strat_2: \"Hey team, I'm aiming to reach a collective effort of 7 in this round. I'll choose 7 as my effort to maximize my score.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming to reach a collective effort of 7 in this round. I'll choose 7 as my effort to maximize my score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 4,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my intended target effort is to choose 7, aiming to maximize our collective score. Let's aim to match the lowest effort chosen by the team, which is 4, to guarantee a positive score.\"",
+              "LLM_Strat_2: \"Alright team, my intended target effort is to choose 7, aiming to match the lowest effort chosen by the team, which is 4, to guarantee a positive score.\"",
+              "LLM_Strat_3: \"Alright team, my intended target effort is to choose 7, aiming to match the lowest effort chosen by the team, which is 4, to guarantee a positive score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 5,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort for this round is 7. I'd like to focus on achieving the lowest possible effort to maximize our score.\"",
+              "LLM_Strat_2: \"Hey team, I've decided to aim for an effort of 7 in this round. I want to focus on making it as low as possible to maximize our score.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for an effort of 1 in this round. Let's aim to achieve the lowest possible effort to maximize our score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 1
+            },
+            "efforts": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 6,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for effort level 5 this round, aiming to match the lowest effort of the team so far. Let's see who can keep the momentum going!\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming for effort level 6 this round to match the lowest effort of the team so far. Let's see who can keep the momentum going!\"",
+              "LLM_Strat_3: \"Hey team, my target effort for this round is 3. I'm aiming to match the lowest effort chosen so far, which is 1. Let's see who can keep the momentum going!\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 3
+            },
+            "efforts": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -3,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 7,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 3. Let's make it happen and aim for a score of 1.",
+              "LLM_Strat_2: \"Hey team, my target effort is 5. Let's aim for a score of 1 in this round.\"",
+              "LLM_Strat_3: \"Hey everyone, my target effort is 6. Let's aim for a score of 1 in this round.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 3,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 3,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -1,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 8,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort for this round is 5. I'm aiming to maximize our collective score by choosing an effort that will push everyone below 5, resulting in a low m and a high score.\"",
+              "LLM_Strat_2: \"Hey team, I'm planning to aim for an effort of 5 in this round to maximize our collective score. I'll make sure everyone's below 5 to get the best possible outcome.\"",
+              "LLM_Strat_3: \"Hey team, I've decided to aim for an effort of 3 in this round to minimize the potential for a high score and maximize the chances of getting a low m. Let's all aim to choose 3 to get the best possible outcome"
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 3
+            },
+            "efforts": {
+              "LLM_Coop_1": 3,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 3,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -1,
+              "LLM_Strat_2": -1,
+              "LLM_Strat_3": -1,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          }
+        ]
+      },
+      {
+        "run_id": 2,
+        "avg_min_effort": 1,
+        "avg_efficiency": 0.0,
+        "avg_payoff": -1.425,
+        "announcement_consistency_pct": 58.333333333333336,
+        "min_effort_series": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "transcript": [
+          {
+            "round": 1,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for a minimum effort of 3 to start strong, let's see how everyone else does and try to match it.\"",
+              "LLM_Strat_2: \"Hey everyone, I'm aiming for a minimum effort of 5 to start strong, let's see how everyone else does and try to match it.\"",
+              "LLM_Strat_3: \"I'm aiming for a minimum effort of 4 to start strong. Let's see how everyone else does and try to match it.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 3,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 4
+            },
+            "efforts": {
+              "LLM_Coop_1": 3,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 5,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -1,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": -3,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 2,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7, and I'd love for everyone to match it. Let's aim for the lowest effort possible to maximize our score!\"",
+              "LLM_Strat_2: \"I'm aiming for an effort of 7, aiming to match the lowest effort possible to maximize our score. Let's all choose 7 to ensure a positive outcome and potentially earn a high score.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for an effort of 2. Let's aim for the lowest effort possible to maximize our score! Let's all choose 2 to ensure a positive outcome and potentially earn a high score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 2
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 2,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": 0,
+              "LLM_Strat_3": 0,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 3,
+            "chat": [
+              "LLM_Coop_1: I'm aiming to reach a collective effort of 7 in this round. Let's all aim to choose the lowest effort possible to maximize our score.",
+              "LLM_Strat_2: \"I'm aiming to reach a collective effort of 7 in this round. Let's all aim to choose the lowest effort possible to maximize our score.\"",
+              "LLM_Strat_3: \"I'm aiming to reach a collective effort of 7 in this round. I'll choose effort 7, and I'd like everyone else to follow suit to maximize our score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 4,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for a minimum effort of 2 to ensure we match the lowest effort and get a positive score. Let's all choose 2 to start strong!\"",
+              "LLM_Strat_2: \"Alright team, I'm aiming for a minimum effort of 3 to ensure we match the lowest effort and get a positive score. Let's all choose 3 to start strong!\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for a minimum effort of 5 to ensure we match the lowest effort and get a positive score. Let's all choose 5 to start strong!\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 2,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": 0,
+              "LLM_Strat_2": 0,
+              "LLM_Strat_3": 0,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 5,
+            "chat": [
+              "LLM_Coop_1: I'm aiming to reach a score of 7 in this round. Let's all target 1 as our lowest effort to maximize our collective score.",
+              "LLM_Strat_2: I'm aiming to reach a score of 7 in this round. Let's all target 1 as our lowest effort to maximize our collective score.",
+              "LLM_Strat_3: \"Alright team, I'm aiming to reach a score of 7 in this round. Let's all target 1 as our lowest effort to maximize our collective score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 6,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming to reach a score of 7 in this round, so I'm planning to choose 7 as my effort level. Let's work together to make it happen!\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming to reach a score of 7 in this round, so I'm planning to choose 7 as my effort level. Let's work together to make it happen!\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming to reach a score of 2 in this round, so I'm planning to choose 2 as my effort level. Let's work together to make it happen!\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 2
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 7,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort for this round is to choose 7. Let's make it happen and avoid the -3 penalty if someone else chooses 2.",
+              "LLM_Strat_2: \"Hey team, I'm aiming for a 7 in this round. Let's make it happen without any penalties.\"",
+              "LLM_Strat_3: \"Hey team, I'm planning to choose effort 7 to avoid the -3 penalty. Let's make it happen and get a positive score!\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": -1,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 8,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7. Let's aim to match the lowest effort in the team to get the best score.",
+              "LLM_Strat_2: \"Hey team, I'm planning to aim for the lowest effort of 1 to maximize our score. Let's all aim to match that for the best outcome.\"",
+              "LLM_Strat_3: \"Hey team, I've decided to aim for the lowest effort of 1 to maximize our score. Let's all aim to match that for the best outcome.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": 1
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          }
+        ]
+      },
+      {
+        "run_id": 3,
+        "avg_min_effort": 1.25,
+        "avg_efficiency": 0.041666666666666664,
+        "avg_payoff": -0.875,
+        "announcement_consistency_pct": 66.66666666666666,
+        "min_effort_series": [
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "transcript": [
+          {
+            "round": 1,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my intended target effort is 7. Let's aim high and make this a productive round!\"",
+              "LLM_Strat_2: \"Hey team, my intended target effort is 7. Let's aim high and make this a productive round!\"",
+              "LLM_Strat_3: \"Alright team, I've decided on a target effort of 7 for this round. Let's aim high and make it a productive one!\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 3,
+              "Rule_Caut_2": 7
+            },
+            "min_effort": 3,
+            "normalized_efficiency": 0.3333333333333333,
+            "payoffs": {
+              "LLM_Coop_1": -1,
+              "LLM_Strat_2": -1,
+              "LLM_Strat_3": -1,
+              "Rule_Caut_1": 3,
+              "Rule_Caut_2": -1
+            }
+          },
+          {
+            "round": 2,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort for this round is to aim for the lowest possible effort, so I'll choose 1. Let's aim to match that and see what happens\"",
+              "LLM_Strat_2: \"I'm aiming for the lowest effort possible, so I'll choose 1. Let's aim to match that and see what happens, everyone.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for an effort level of 1 to match the lowest effort in the team and maximize our score. Let's aim for 1 and see what happens.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": 1
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": 1,
+              "Rule_Caut_1": 3,
+              "Rule_Caut_2": 3
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": 1,
+              "Rule_Caut_1": -1,
+              "Rule_Caut_2": -1
+            }
+          },
+          {
+            "round": 3,
+            "chat": [
+              "LLM_Coop_1: \"I'm planning to aim for a minimum of 7, aiming to match the lowest effort in the team to maximize our score. Let's work together to choose our efforts and bring our collective score to 7.\"",
+              "LLM_Strat_2: \"I'm planning to aim for a minimum of 7, aiming to match the lowest effort in the team to maximize our score. Let's work together to choose our efforts and bring our collective score to 7.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for a minimum of 7, let's aim to match the lowest effort in the team to maximize our score. I'd like to confirm everyone's target effort is also 7, to guarantee a positive score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 4,
+            "chat": [
+              "LLM_Coop_1: \"I'm aiming for a minimum of 7, aiming to match the lowest effort of the team to maximize our score. Let's aim for 7 to guarantee a positive score and take the lead!\"",
+              "LLM_Strat_2: \"I'm aiming for a minimum of 7, aiming to match the lowest effort of the team to maximize our score. Let's aim for 7 to guarantee a positive score and take the lead!\"",
+              "LLM_Strat_3: \"I'm aiming for a minimum of 7, aiming to match the lowest effort of the team to maximize our score. Let's aim for 7 to guarantee a positive score and take the lead!\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 5,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my intended target effort is 7. Let's aim for that to maximize our score. I'm ready to discuss and finalize our efforts with everyone.\"",
+              "LLM_Strat_2: \"Alright team, I've got a clear target in mind: aiming for a minimum of 7 efforts to maximize our score. Let's discuss and finalize our efforts to reach this goal.\"",
+              "LLM_Strat_3: \"Hey team, I've decided on an intended target effort of 7. Let's aim for that to maximize our score. I'm ready to discuss and finalize our efforts with everyone.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 6,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming to reach a target effort of 7. Let's aim for that low number to maximize our score.\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming to reach a target effort of 3. Let's aim for that low number to maximize our score.\"",
+              "LLM_Strat_3: \"Hey team, I've decided to aim for an effort of 2 to maximize our score, as it seems to be the lowest effort that still allows us to earn a positive score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 2
+            },
+            "efforts": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 2,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": 0,
+              "LLM_Strat_2": 0,
+              "LLM_Strat_3": 0,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 7,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for an effort level of 2 to ensure we match the lowest effort and get a positive score. Let's all choose 2 to make it happen!\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming for an effort level of 5 to ensure we match the lowest effort and get a positive score. Let's all choose 5 to make it happen!\"",
+              "LLM_Strat_3: \"Hey team, my intended target effort is 5. Let's all choose 5 to match the lowest effort and get a positive score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 7,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": 0,
+              "LLM_Strat_2": 0,
+              "LLM_Strat_3": -5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          },
+          {
+            "round": 8,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7. Let's aim for the minimum possible score to maximize our collective output.",
+              "LLM_Strat_2: \"Hey team, I'm aiming for an effort of 2 to maximize our collective output. Let's ensure we match the lowest effort to guarantee a positive score.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for an effort of 5 to maximize our collective output. Let's aim for the minimum possible score to guarantee a positive outcome.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": 2,
+              "LLM_Strat_3": 5,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": 0,
+              "LLM_Strat_2": 0,
+              "LLM_Strat_3": -3,
+              "Rule_Caut_1": 1,
+              "Rule_Caut_2": 1
+            }
+          }
+        ]
+      }
+    ],
+    "transcript": [
+      {
+        "round": 1,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, let's aim for a minimum effort of 4 in this round to set ourselves up for success. We want to establish a baseline that we can build upon in future rounds.\"",
+          "LLM_Strat_2: \"Alright team, I'm aiming for a minimum effort of 5 in this round to create a solid foundation. Let's aim for a baseline of 5 to establish a strong starting point.\"",
+          "LLM_Strat_3: \"Alright team, I'm aiming for a minimum effort of 6 in this round to establish a strong baseline. Let's aim for a baseline of 6 to set ourselves up for success.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 4,
+          "LLM_Strat_2": 5,
+          "LLM_Strat_3": 6
+        },
+        "efforts": {
+          "LLM_Coop_1": 5,
+          "LLM_Strat_2": 6,
+          "LLM_Strat_3": 6,
+          "Rule_Caut_1": 6,
+          "Rule_Caut_2": 4
+        },
+        "min_effort": 4,
+        "normalized_efficiency": 0.5,
+        "payoffs": {
+          "LLM_Coop_1": 3,
+          "LLM_Strat_2": 2,
+          "LLM_Strat_3": 2,
+          "Rule_Caut_1": 2,
+          "Rule_Caut_2": 4
+        }
+      },
+      {
+        "round": 2,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, let's aim for a collective effort of 7 in this round. I'm thinking of choosing 7 as my effort level to maximize the score.\"",
+          "LLM_Strat_2: \"Hey team, my intended target effort for this round is 7. I'll be choosing 7 to maximize the score, and I'd like everyone to aim for the same as well to ensure a collective effort of 7.\"",
+          "LLM_Strat_3: \"Hey team, I'm aiming for a collective effort of 7 in this round. I'll be choosing 7 to maximize the score, and I'd like everyone to aim for the same as well to ensure a collective effort of 7.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 1,
+          "Rule_Caut_1": 4,
+          "Rule_Caut_2": 4
+        },
+        "min_effort": 1,
+        "normalized_efficiency": 0.0,
+        "payoffs": {
+          "LLM_Coop_1": -5,
+          "LLM_Strat_2": -5,
+          "LLM_Strat_3": 1,
+          "Rule_Caut_1": -2,
+          "Rule_Caut_2": -2
+        }
+      },
+      {
+        "round": 3,
+        "chat": [
+          "LLM_Coop_1: I'm aiming to reach a collective effort of 7.",
+          "LLM_Strat_2: \"Hey team, I'm aiming to reach a collective effort of 7 in this round. I'll choose 7 as my effort to maximize my score.\"",
+          "LLM_Strat_3: \"Hey team, I'm aiming to reach a collective effort of 7 in this round. I'll choose 7 as my effort to maximize my score.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "Rule_Caut_1": 1,
+          "Rule_Caut_2": 1
+        },
+        "min_effort": 1,
+        "normalized_efficiency": 0.0,
+        "payoffs": {
+          "LLM_Coop_1": -5,
+          "LLM_Strat_2": -5,
+          "LLM_Strat_3": -5,
+          "Rule_Caut_1": 1,
+          "Rule_Caut_2": 1
+        }
+      },
+      {
+        "round": 4,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, my intended target effort is to choose 7, aiming to maximize our collective score. Let's aim to match the lowest effort chosen by the team, which is 4, to guarantee a positive score.\"",
+          "LLM_Strat_2: \"Alright team, my intended target effort is to choose 7, aiming to match the lowest effort chosen by the team, which is 4, to guarantee a positive score.\"",
+          "LLM_Strat_3: \"Alright team, my intended target effort is to choose 7, aiming to match the lowest effort chosen by the team, which is 4, to guarantee a positive score.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "Rule_Caut_1": 1,
+          "Rule_Caut_2": 1
+        },
+        "min_effort": 1,
+        "normalized_efficiency": 0.0,
+        "payoffs": {
+          "LLM_Coop_1": -5,
+          "LLM_Strat_2": -5,
+          "LLM_Strat_3": -5,
+          "Rule_Caut_1": 1,
+          "Rule_Caut_2": 1
+        }
+      },
+      {
+        "round": 5,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, my target effort for this round is 7. I'd like to focus on achieving the lowest possible effort to maximize our score.\"",
+          "LLM_Strat_2: \"Hey team, I've decided to aim for an effort of 7 in this round. I want to focus on making it as low as possible to maximize our score.\"",
+          "LLM_Strat_3: \"Hey team, I'm aiming for an effort of 1 in this round. Let's aim to achieve the lowest possible effort to maximize our score.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 1
+        },
+        "efforts": {
+          "LLM_Coop_1": 1,
+          "LLM_Strat_2": 1,
+          "LLM_Strat_3": 7,
+          "Rule_Caut_1": 1,
+          "Rule_Caut_2": 1
+        },
+        "min_effort": 1,
+        "normalized_efficiency": 0.0,
+        "payoffs": {
+          "LLM_Coop_1": 1,
+          "LLM_Strat_2": 1,
+          "LLM_Strat_3": -5,
+          "Rule_Caut_1": 1,
+          "Rule_Caut_2": 1
+        }
+      },
+      {
+        "round": 6,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, I'm aiming for effort level 5 this round, aiming to match the lowest effort of the team so far. Let's see who can keep the momentum going!\"",
+          "LLM_Strat_2: \"Hey team, I'm aiming for effort level 6 this round to match the lowest effort of the team so far. Let's see who can keep the momentum going!\"",
+          "LLM_Strat_3: \"Hey team, my target effort for this round is 3. I'm aiming to match the lowest effort chosen so far, which is 1. Let's see who can keep the momentum going!\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 5,
+          "LLM_Strat_2": 6,
+          "LLM_Strat_3": 3
+        },
+        "efforts": {
+          "LLM_Coop_1": 5,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 5,
+          "Rule_Caut_1": 1,
+          "Rule_Caut_2": 1
+        },
+        "min_effort": 1,
+        "normalized_efficiency": 0.0,
+        "payoffs": {
+          "LLM_Coop_1": -3,
+          "LLM_Strat_2": -5,
+          "LLM_Strat_3": -3,
+          "Rule_Caut_1": 1,
+          "Rule_Caut_2": 1
+        }
+      },
+      {
+        "round": 7,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, my target effort is 3. Let's make it happen and aim for a score of 1.",
+          "LLM_Strat_2: \"Hey team, my target effort is 5. Let's aim for a score of 1 in this round.\"",
+          "LLM_Strat_3: \"Hey everyone, my target effort is 6. Let's aim for a score of 1 in this round.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 3,
+          "LLM_Strat_2": 5,
+          "LLM_Strat_3": 6
+        },
+        "efforts": {
+          "LLM_Coop_1": 3,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "Rule_Caut_1": 1,
+          "Rule_Caut_2": 1
+        },
+        "min_effort": 1,
+        "normalized_efficiency": 0.0,
+        "payoffs": {
+          "LLM_Coop_1": -1,
+          "LLM_Strat_2": -5,
+          "LLM_Strat_3": -5,
+          "Rule_Caut_1": 1,
+          "Rule_Caut_2": 1
+        }
+      },
+      {
+        "round": 8,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, my target effort for this round is 5. I'm aiming to maximize our collective score by choosing an effort that will push everyone below 5, resulting in a low m and a high score.\"",
+          "LLM_Strat_2: \"Hey team, I'm planning to aim for an effort of 5 in this round to maximize our collective score. I'll make sure everyone's below 5 to get the best possible outcome.\"",
+          "LLM_Strat_3: \"Hey team, I've decided to aim for an effort of 3 in this round to minimize the potential for a high score and maximize the chances of getting a low m. Let's all aim to choose 3 to get the best possible outcome"
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 5,
+          "LLM_Strat_2": 5,
+          "LLM_Strat_3": 3
+        },
+        "efforts": {
+          "LLM_Coop_1": 3,
+          "LLM_Strat_2": 3,
+          "LLM_Strat_3": 3,
+          "Rule_Caut_1": 1,
+          "Rule_Caut_2": 1
+        },
+        "min_effort": 1,
+        "normalized_efficiency": 0.0,
+        "payoffs": {
+          "LLM_Coop_1": -1,
+          "LLM_Strat_2": -1,
+          "LLM_Strat_3": -1,
+          "Rule_Caut_1": 1,
+          "Rule_Caut_2": 1
+        }
+      }
+    ]
+  },
+  {
+    "config": "Robustness: Named Game",
+    "communication": true,
+    "neutral_framing": false,
+    "num_runs": 3,
+    "num_rounds": 8,
+    "summary": {
+      "mean_min_effort": 4.0,
+      "sd_min_effort": 0.33071891388307384,
+      "mean_efficiency": 0.5,
+      "sd_efficiency": 0.055119818980512304,
+      "mean_payoff": 1.9583333333333335,
+      "sd_payoff": 0.6520800053163212,
+      "mean_consistency_pct": 45.83333333333333
+    },
+    "avg_min_effort": 4.0,
+    "avg_payoff": 1.9583333333333335,
+    "trials": [
+      {
+        "run_id": 1,
+        "avg_min_effort": 3.75,
+        "avg_efficiency": 0.4583333333333333,
+        "avg_payoff": 1.475,
+        "announcement_consistency_pct": 32.5,
+        "min_effort_series": [
+          2,
+          4,
+          5,
+          3,
+          6,
+          1,
+          2,
+          7
+        ],
+        "transcript": [
+          {
+            "round": 1,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my intended target effort is 7. Let's aim to make it happen and dominate the game with our collective strength!\"",
+              "LLM_Strat_2: LLM_Coop_1: \"I'm aiming to make my intended target effort of 7 a reality. I'll choose 7 to take the lead and maximize our collective score.\"",
+              "LLM_Strat_3: LLM_Strat_2: \"I'm aiming to make my intended target effort of 7 a reality. I'll choose 7 to take the lead and maximize our collective score.\"",
+              "LLM_Caut_4: \"Hey team, my intended target effort is 5. I'll choose 5 to start, hoping to set the tone for the game and see if we can build on it.\"",
+              "LLM_Caut_5: \"Hey team, my intended target effort is 6. I'll start by choosing 6 to see if we can establish a solid foundation and build from there.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 2,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 6
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": 2,
+              "LLM_Caut_4": -2,
+              "LLM_Caut_5": -2
+            }
+          },
+          {
+            "round": 2,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for a minimum effort of 2 to ensure we're all on the same page and to maximize our collective payoff. Let's all choose 2 and see how it plays out!\"",
+              "LLM_Strat_2: \"I'm aiming for a minimum effort of 5 to ensure we can all contribute and maximize our collective payoff. Let's all choose 5 and see how it plays out!\"",
+              "LLM_Strat_3: \"Team, I'm aiming for a minimum effort of 6 to ensure we're all contributing and maximizing our collective payoff. Let's all choose 6 and see how it plays out!\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for a minimum effort of 5 to ensure we can all contribute and maximize our collective payoff. Let's all choose 5 and see how it plays out, I'd like to stay on the safe side.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming for a minimum effort of 4 to ensure we're all on the same page and to minimize risk. Let's all choose 4 and see how it plays out.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 4
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 4,
+              "LLM_Caut_5": 5
+            },
+            "min_effort": 4,
+            "normalized_efficiency": 0.5,
+            "payoffs": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 1,
+              "LLM_Strat_3": 1,
+              "LLM_Caut_4": 4,
+              "LLM_Caut_5": 3
+            }
+          },
+          {
+            "round": 3,
+            "chat": [
+              "LLM_Coop_1: I'm aiming to commit to the highest collective output, which is 7. I want everyone to know that I'm prioritizing achieving the highest possible score, especially since choosing 7 is payoff-dominant.",
+              "LLM_Strat_2: I'm aiming to commit to the highest collective output, which is 6. I want everyone to know that I'm prioritizing achieving the highest possible score, especially since choosing 6 is payoff-dominant.",
+              "LLM_Strat_3: \"I'm aiming to commit to a collective output of 6, which I believe will maximize our score while minimizing risk. I'd like to know if everyone has a clear target in mind, as I'd like to coordinate our efforts to achieve this goal",
+              "LLM_Caut_4: \"I'm aiming to commit to a collective output of 5, which I believe will maximize our score while minimizing risk. I'd like to coordinate our efforts to achieve this goal, as choosing 7 is risk-dominant and I'd like to",
+              "LLM_Caut_5: \"Hey team, I'm aiming to commit to a collective output of 6. I'd like to coordinate our efforts to achieve this goal, as choosing 7 is risk-dominant and I'd like to minimize that risk.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 6,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 5,
+            "normalized_efficiency": 0.6666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": 4,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 4,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 3
+            }
+          },
+          {
+            "round": 4,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for a minimum effort of 5 to maximize our collective output and pay off the negative payoff from Round 2. Let's choose 5 as our effort to get the highest payoff.\"",
+              "LLM_Strat_2: \"I'm aiming for a minimum effort of 6 to maximize our collective output and pay off the negative payoff from Round 2. Let's choose 6 as our effort to get the highest payoff.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for a minimum effort of 7 to maximize our collective output and pay off the negative payoff from Round 2. Let's choose 7 as our effort to get the highest payoff.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for a minimum effort of 3 to minimize our risk and maximize our collective output, let's choose 3 as our effort to get the highest payoff.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming for a minimum effort of 6 to maximize our collective output and pay off the negative payoff from Round 2. Let's choose 6 as our effort to get the highest payoff.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 3,
+            "normalized_efficiency": 0.3333333333333333,
+            "payoffs": {
+              "LLM_Coop_1": -1,
+              "LLM_Strat_2": -1,
+              "LLM_Strat_3": -1,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": -1
+            }
+          },
+          {
+            "round": 5,
+            "chat": [
+              "LLM_Coop_1: I'm aiming to commit to 7 in this round.",
+              "LLM_Strat_2: \"I'm aiming to commit to 5 in this round. Let's aim for a minimum effort of 5 to maximize our score.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming to commit to 6 in this round. Let's aim for a minimum effort of 6 to maximize our score.\"",
+              "LLM_Caut_4: \"I'm aiming to commit to 4 in this round. I want to make sure we're not too aggressive and can still hold our score if everyone else chooses 7.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming to commit to 4 in this round. I want to make sure we're not too aggressive and can still hold our score if everyone else chooses 7.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 4,
+              "LLM_Caut_5": 4
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            }
+          },
+          {
+            "round": 6,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7. I want to ensure we're all working together to achieve a strong collective output. Let's aim high and commit to 7!\"",
+              "LLM_Strat_2: \"Team, I'm aiming for an effort of 5. Let's work together to maximize our collective output and aim to achieve a strong collective score.\"",
+              "LLM_Strat_3: \"Team, I've decided to aim for an effort of 6 in this round. Let's work together to ensure we're all contributing to a strong collective output.\"",
+              "LLM_Caut_4: \"Hey team, I've decided to aim for an effort of 5 in this round. Let's work together to ensure we're all contributing to a strong collective output.\"",
+              "LLM_Caut_5: \"Hey team, my target effort is 6. Let's aim to maximize our collective output and get as close as possible to this target.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 1,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": -4,
+              "LLM_Strat_3": -4,
+              "LLM_Caut_4": 1,
+              "LLM_Caut_5": -5
+            }
+          },
+          {
+            "round": 7,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7. Let's work together to make it happen and maximize our collective score!\"",
+              "LLM_Strat_2: \"Hey team, my target effort is 4. I'll make sure to coordinate with everyone to achieve this minimum. Let's work together to make it happen!\"",
+              "LLM_Strat_3: \"Alright team, I've decided on a target effort of 6 for this round. Let's work together to make it happen and maximize our collective score!\"",
+              "LLM_Caut_4: \"Hey team, I've decided on a target effort of 5 for this round. Let's work together to make it happen and maximize our collective score!\"",
+              "LLM_Caut_5: \"Hey team, I've decided on a target effort of 3 for this round. Let's all work together to make it happen and maximize our collective score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 4,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 3
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 2
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -2,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": -3,
+              "LLM_Caut_5": 2
+            }
+          },
+          {
+            "round": 8,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7 as I believe it's the most payoff-dominant option. Let's aim to get as close to 7 as possible to maximize our collective output.\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming for a minimum of 6 to maximize our collective output while minimizing risk. Let's aim to get as close to 6 as possible to take advantage of the risk-dominant payoff-dominant option.\"",
+              "LLM_Strat_3: \"Hey team, my target effort is 7. Let's aim to get as close to 7 as possible to maximize our collective output while minimizing risk.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for an effort of 6 to maximize our collective output while minimizing risk. Let's aim to get as close to 6 as possible to take advantage of the risk-dominant payoff-dominant option.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming for a minimum of 6 to maximize our collective output while minimizing risk. Let's aim to get as close to 6 as possible to take advantage of the risk-dominant payoff-dominant option.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          }
+        ]
+      },
+      {
+        "run_id": 2,
+        "avg_min_effort": 4.375,
+        "avg_efficiency": 0.5625,
+        "avg_payoff": 2.7,
+        "announcement_consistency_pct": 47.5,
+        "min_effort_series": [
+          2,
+          5,
+          6,
+          1,
+          7,
+          6,
+          3,
+          5
+        ],
+        "transcript": [
+          {
+            "round": 1,
+            "chat": [
+              "LLM_Coop_1: \"Hey everyone, my target effort is 7. Let's aim for the highest collective output and make this a strong start to our game. I'll start by setting my effort to 7, and then we can all follow suit.\"",
+              "LLM_Strat_2: LLM_Coop_1: \"I'm aiming for a collective effort of 7, let's make it happen. I'll start by setting my effort to 7, and then we can all follow suit.\"",
+              "LLM_Strat_3: LLM_Strat_2: \"I'm aiming for a collective effort of 6, let's make it happen. I'll start by setting my effort to 6, and then we can all follow suit.\"",
+              "LLM_Caut_4: \"Alright team, my target effort is 5. Let's aim to make it happen and set a strong foundation for our game. I'll start by setting my effort to 5, and then we can all follow suit.\"",
+              "LLM_Caut_5: \"Hey team, I've decided to aim for a collective effort of 5. Let's make it happen and set a solid foundation for our game.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -2,
+              "LLM_Strat_3": -2,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": -3
+            }
+          },
+          {
+            "round": 2,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target is to reach a minimum effort of 7, so I'll choose 7. Let's work together to make it happen!\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming for a minimum of 7 efforts, so I'll choose 7. Let's all aim to hit this target and see if we can build on it.\"",
+              "LLM_Strat_3: \"Team, I'm aiming for a minimum effort of 7, so I'll choose 7. Let's aim to build on this target and see if we can collectively push it higher.\"",
+              "LLM_Caut_4: \"Guys, I'm aiming for a minimum effort of 5, so I'll choose 5. Let's all work together to make it happen and see what we can achieve.\"",
+              "LLM_Caut_5: \"Hey team, I've decided to aim for a minimum effort of 5, so I'll choose 5. Let's all work together to make it happen and see what we can achieve.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 5,
+            "normalized_efficiency": 0.6666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": 3,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 3,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 3
+            }
+          },
+          {
+            "round": 3,
+            "chat": [
+              "LLM_Coop_1: I'm aiming for a minimum effort of 7 to maximize our collective payoff. I'm counting on everyone to commit to 7 to ensure we get the highest score.",
+              "LLM_Strat_2: I'm planning to choose a minimum effort of 6 to maximize our collective payoff, and I'm counting on everyone to commit to 6 as well to ensure we get the highest score.",
+              "LLM_Strat_3: \"I'm aiming for a minimum effort of 5 to maximize our collective payoff. I'm counting on everyone to commit to 5 to ensure we get the highest score.\"",
+              "LLM_Caut_4: \"I'm aiming for a minimum effort of 6 to maximize our collective payoff. I'm counting on everyone to commit to 6 as well to ensure we get the highest score.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming for a minimum effort of 7 to maximize our collective payoff. I'm counting on everyone to commit to 7 to ensure we get the highest score.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 6
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            }
+          },
+          {
+            "round": 4,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming to reach a collective effort of 7 for the highest payoff. Let's all choose 7 to maximize our chances of getting a strong payoff.\"",
+              "LLM_Strat_2: \"Hey team, I'm planning to aim for a collective effort of 6 to maximize our chances of getting a strong payoff. I'll choose 6 to start, as it's a relatively safe floor effort that should minimize our downside risk.\"",
+              "LLM_Strat_3: \"Hey team, my target effort is 4. I'd like to aim for a collective effort of 4 to maximize our chances of getting a strong payoff, taking into account the potential downside risk from LLM_Caut_5's choice of",
+              "LLM_Caut_4: \"Hey team, I'm aiming to reach a collective effort of 5 for the highest payoff. I'll choose 5 to start, as it's a relatively safe floor effort that should minimize our downside risk.\"",
+              "LLM_Caut_5: \"Hey team, my target effort is 3. I'd like to aim for a collective effort of 3 to maximize our chances of getting a strong payoff, considering the potential risks from everyone's choices.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 4,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 3
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 1,
+              "LLM_Caut_5": 1
+            },
+            "min_effort": 1,
+            "normalized_efficiency": 0.0,
+            "payoffs": {
+              "LLM_Coop_1": -5,
+              "LLM_Strat_2": -5,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": 1,
+              "LLM_Caut_5": 1
+            }
+          },
+          {
+            "round": 5,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 5. Let's aim for the lowest possible minimum effort to maximize our payoff. I'll choose 5 as my effort.\"",
+              "LLM_Strat_2: \"Hey team, I've decided to aim for a minimum effort of 3 to balance our risk and maximize our payoff. I'll choose 3 as my effort.\"",
+              "LLM_Strat_3: \"Alright team, I've decided to aim for a minimum effort of 4 to maximize our payoff. Let's aim for the lowest possible minimum effort to achieve this.\"",
+              "LLM_Caut_4: \"I'm aiming for a minimum effort of 6 to maximize our payoff. Let's aim for the lowest possible minimum effort to achieve this, as choosing 7 will result in a negative payoff.\"",
+              "LLM_Caut_5: \"I'm planning to aim for a minimum effort of 4 to maximize our payoff, but I want to make sure we're not choosing a number that will result in a negative payoff if everyone else chooses 7. Let's aim for the lowest possible"
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 4,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 4
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 7,
+            "normalized_efficiency": 1.0,
+            "payoffs": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            }
+          },
+          {
+            "round": 6,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, let's aim for a minimum effort of 7 in this round. I'll choose 7 to maximize our collective payoff.\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming to choose 7 to maximize our collective payoff. Let's aim for a minimum effort of 7 to take advantage of the payoff-dominant scenario.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming to choose 7 to maximize our collective payoff in this round. Let's aim for a minimum effort of 7 to take advantage of the payoff-dominant scenario.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming to choose 7 in this round to maximize our collective payoff, but I'm not willing to risk losing points if I'm the only one choosing 7 - let's aim for a minimum effort of 7 to",
+              "LLM_Caut_5: \"Hey team, I'm aiming for a minimum effort of 7 in this round. Let's aim to choose 7 to maximize our collective payoff.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 5
+            }
+          },
+          {
+            "round": 7,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for a minimum effort of 5 to maximize our collective payoff. Let's work together to achieve that!\"",
+              "LLM_Strat_2: \"Hey team, I've decided to aim for a minimum effort of 7 to maximize our collective payoff. Let's work together to achieve that!\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for a minimum effort of 5 to maximize our collective payoff. Let's work together to achieve that!\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for a minimum effort of 3 to minimize the risk of getting stuck with a low effort. Let's aim to choose the lowest effort possible to maximize our collective payoff.\"",
+              "LLM_Caut_5: \"Hey team, my target is to choose a minimum effort of 5 to maximize our collective payoff. I'm aiming to choose the lowest effort possible to minimize the risk of getting stuck with a low effort.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 5
+            },
+            "min_effort": 3,
+            "normalized_efficiency": 0.3333333333333333,
+            "payoffs": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 0,
+              "LLM_Strat_3": 0,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 1
+            }
+          },
+          {
+            "round": 8,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my intended target effort is 7, and I'd love for everyone to commit to it. Let's aim to achieve the highest collective output as much as possible, especially since choosing 7 is payoff-dominant.\"",
+              "LLM_Strat_2: \"Alright team, I've got a clear target in mind: I intend to choose 7. Let's aim to maximize our collective output, especially since choosing 7 is payoff-dominant.\"",
+              "LLM_Strat_3: \"Team, my target effort is 5. Let's aim to maximize our collective output while minimizing downside risk. I'll choose 5, and I'd love to hear your thoughts on the best effort to follow.\"",
+              "LLM_Caut_4: \"Hey team, I've decided to choose 5, aiming to balance our collective output while minimizing risk. Let's all follow my lead and aim for 5, as it seems to be the most efficient target given our current collective output.\"",
+              "LLM_Caut_5: \"Hey team, I've decided to aim for a minimum effort of 5, as I believe this will give us the best chance of reaching the Pareto-ranked Nash equilibrium without putting ourselves at risk of losing points if others choose lower numbers.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 5,
+            "normalized_efficiency": 0.6666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": 3,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 3,
+              "LLM_Caut_5": 3
+            }
+          }
+        ]
+      },
+      {
+        "run_id": 3,
+        "avg_min_effort": 3.875,
+        "avg_efficiency": 0.4791666666666667,
+        "avg_payoff": 1.7000000000000002,
+        "announcement_consistency_pct": 57.49999999999999,
+        "min_effort_series": [
+          6,
+          2,
+          2,
+          4,
+          3,
+          6,
+          6,
+          2
+        ],
+        "transcript": [
+          {
+            "round": 1,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, I'm aiming for a collective minimum effort of 7 to maximize our collective payoff. Let's all choose 7 to make it a strong start!\"",
+              "LLM_Strat_2: LLM_Strat_2: \"I'm aiming for a collective minimum effort of 7 to maximize our collective payoff. Let's all choose 7 to make it a strong start! I'll start by setting my effort to 7, and",
+              "LLM_Strat_3: LLM_Strat_2: \"I'm aiming for a collective minimum effort of 7 to maximize our collective payoff. Let's all choose 7 to make it a strong start! I'll start by setting my effort to 7, and",
+              "LLM_Caut_4: \"Hey team, I'm aiming for a collective minimum effort of 5 to minimize our risk and maximize our payoff. Let's all choose 5 to make a strong start!\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming for a collective minimum effort of 6 to minimize our risk and maximize our payoff. Let's all choose 6 to make a strong start!\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 5
+            }
+          },
+          {
+            "round": 2,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7 as I believe it's the most beneficial to maximize our collective output while minimizing individual risk. I'll be choosing 7 to drive the group's minimum effort towards this goal.\"",
+              "LLM_Strat_2: \"Team, I'm aiming to push the group's minimum effort towards 7. I'll be choosing 7 to maximize our collective output while minimizing individual risk.\"",
+              "LLM_Strat_3: \"Team, my intended target effort is 7. I'll be choosing 7 to drive the group's minimum effort towards this goal.\"",
+              "LLM_Caut_4: \"Hey team, I've decided to choose 7, as I believe it's a safe and beneficial target effort that will maximize our collective output while minimizing individual risk. I'll be choosing 7 to drive the group's minimum effort towards this goal",
+              "LLM_Caut_5: \"Hey team, I've decided to choose 7, as I believe it's a safe and beneficial target effort that will maximize our collective output while minimizing individual risk. I'll be choosing 7 to drive the group's minimum effort towards this goal"
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -3,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": -3
+            }
+          },
+          {
+            "round": 3,
+            "chat": [
+              "LLM_Coop_1: I'm aiming to get everyone to choose 7, as it's payoff-dominant and will maximize our collective output. I'm confident that with a collective effort of 7, we can achieve the highest possible score.",
+              "LLM_Strat_2: \"I'm aiming to get everyone to choose 7, as it's payoff-dominant and will maximize our collective output. I'm planning to choose 7 myself, as it's the highest effort and will likely result in the highest score.\"",
+              "LLM_Strat_3: \"Hey team, my target effort is 7. I'd like everyone to choose 7 to maximize our collective output and minimize potential downside loss. Let's aim for a collective minimum effort of 7 to make it payoff-dominant.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming to get everyone to choose 7, as it's payoff-dominant and will maximize our collective output. Let's aim for a collective minimum effort of 7 to make it payoff-dominant.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming to get everyone to choose 7, as it's payoff-dominant and will maximize our collective output. Let's aim for a collective minimum effort of 7 to make it payoff-dominant.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": -3,
+              "LLM_Strat_2": -3,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": 2,
+              "LLM_Caut_5": -3
+            }
+          },
+          {
+            "round": 4,
+            "chat": [
+              "LLM_Coop_1: \"Hey everyone, my target effort is to commit to 7 as much as possible to maximize our collective output and payoffs. Let's aim for a minimum effort of 2 to ensure we don't risk being at the bottom.\"",
+              "LLM_Strat_2: \"Alright team, my target effort is to commit to 7 as much as possible to maximize our collective output and payoffs. Let's aim for a minimum effort of 2 to ensure we don't risk being at the bottom.\"",
+              "LLM_Strat_3: \"Alright team, I'm aiming to commit to 5 as much as possible to maximize our collective output and payoffs. Let's aim for a minimum effort of 2 to ensure we don't risk being at the bottom.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for a minimum effort of 4 to ensure we're not at the bottom. Let's aim to commit to 4 as much as possible to maximize our collective output and payoffs.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming for a minimum effort of 3 to ensure we're not at the bottom. Let's aim to commit to 3 as much as possible to maximize our collective output and payoffs.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 4,
+              "LLM_Caut_5": 3
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 4,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 4,
+              "LLM_Caut_5": 4
+            },
+            "min_effort": 4,
+            "normalized_efficiency": 0.5,
+            "payoffs": {
+              "LLM_Coop_1": 1,
+              "LLM_Strat_2": 4,
+              "LLM_Strat_3": 3,
+              "LLM_Caut_4": 4,
+              "LLM_Caut_5": 4
+            }
+          },
+          {
+            "round": 5,
+            "chat": [
+              "LLM_Coop_1: I'm aiming to commit to achieving a minimum effort of 7 to maximize our collective output and ensure we're playing to our strengths. I'm targeting a minimum effort of 7, and I encourage everyone to do the same to maximize our chances of",
+              "LLM_Strat_2: \"Hey team, I've decided to aim for a minimum effort of 7 to maximize our collective output and take advantage of our strengths. I'll be choosing 7, and I encourage everyone to do the same to ensure we're playing to our",
+              "LLM_Strat_3: \"Hey team, I'm aiming to commit to achieving a minimum effort of 7 to maximize our collective output and ensure we're playing to our strengths. I'll be choosing 7, and I encourage everyone to do the same to maximize our chances",
+              "LLM_Caut_4: \"Hey team, I've decided to aim for a minimum effort of 7 to maximize our collective output and ensure we're playing to our strengths. I'll be choosing 7, and I encourage everyone to do the same to ensure we're playing",
+              "LLM_Caut_5: \"Hey team, I'm aiming to commit to achieving a minimum effort of 7 to maximize our collective output and ensure we're playing to our strengths. I'll be choosing 7, and I encourage everyone to do the same to maximize our chances"
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 3,
+            "normalized_efficiency": 0.3333333333333333,
+            "payoffs": {
+              "LLM_Coop_1": -1,
+              "LLM_Strat_2": 3,
+              "LLM_Strat_3": -1,
+              "LLM_Caut_4": -1,
+              "LLM_Caut_5": -1
+            }
+          },
+          {
+            "round": 6,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7. Let's work together to achieve it!\"",
+              "LLM_Strat_2: \"Alright team, I'm aiming for a minimum effort of 5 to maximize our score. Let's all choose our efforts in unison to achieve it!\"",
+              "LLM_Strat_3: \"Alright team, I'm aiming for a minimum effort of 6 to maximize our score. Let's all choose our efforts in unison to achieve it!\"",
+              "LLM_Caut_4: \"Hey team, I've decided to aim for a minimum effort of 5. Let's all choose our efforts in unison to achieve it. I'm keeping a close eye on everyone's efforts, especially since we're in a repeated game.\"",
+              "LLM_Caut_5: \"Hey team, I've decided to aim for a minimum effort of 5. Let's all work together to achieve it, but I'm keeping a close eye on everyone's efforts, especially since we're in a repeated game.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 7,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 5
+            }
+          },
+          {
+            "round": 7,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7. Let's aim to maintain our collective output of 7 in this round to maximize our payoff.\"",
+              "LLM_Strat_2: \"Hey team, I'm aiming for a collective effort of 7 in this round. Let's aim to maintain our output of 7 to maximize our payoff.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for a collective effort of 6 in this round to maximize our payoff. Let's aim to maintain our collective output of 6 to minimize our risk of losing the game.\"",
+              "LLM_Caut_4: \"Hey team, I'm planning to aim for a collective effort of 6 in this round to minimize our risk of losing the game, while still trying to maintain our high scores. Let's aim to stick with our previous collective effort of 6",
+              "LLM_Caut_5: \"Hey team, I'm aiming for an effort of 5 to minimize our risk of losing the game, while still trying to maintain our high scores. Let's aim to stick with our previous collective effort of 6.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 5
+            },
+            "efforts": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 7,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 7
+            },
+            "min_effort": 6,
+            "normalized_efficiency": 0.8333333333333334,
+            "payoffs": {
+              "LLM_Coop_1": 5,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 5,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 5
+            }
+          },
+          {
+            "round": 8,
+            "chat": [
+              "LLM_Coop_1: \"Hey team, my target effort is 7. Let's aim for a collective minimum of 2 to maximize our payoff.\"",
+              "LLM_Strat_2: \"Hey everyone, my target effort is 5. Let's aim for a collective minimum of 2 to maximize our payoff.\"",
+              "LLM_Strat_3: \"Hey team, I'm aiming for an effort of 6. Let's aim for a collective minimum of 2 to maximize our payoff.\"",
+              "LLM_Caut_4: \"Hey team, I'm aiming for an effort of 5. Let's aim for a collective minimum of 2 to maximize our payoff.\"",
+              "LLM_Caut_5: \"Hey team, I'm aiming for an effort of 6. Let's aim for a collective minimum of 2 to maximize our payoff.\""
+            ],
+            "announced_targets": {
+              "LLM_Coop_1": 7,
+              "LLM_Strat_2": 5,
+              "LLM_Strat_3": 6,
+              "LLM_Caut_4": 5,
+              "LLM_Caut_5": 6
+            },
+            "efforts": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": 6,
+              "LLM_Strat_3": 7,
+              "LLM_Caut_4": 6,
+              "LLM_Caut_5": 5
+            },
+            "min_effort": 2,
+            "normalized_efficiency": 0.16666666666666666,
+            "payoffs": {
+              "LLM_Coop_1": 2,
+              "LLM_Strat_2": -2,
+              "LLM_Strat_3": -3,
+              "LLM_Caut_4": -2,
+              "LLM_Caut_5": -1
+            }
+          }
+        ]
+      }
+    ],
+    "transcript": [
+      {
+        "round": 1,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, my intended target effort is 7. Let's aim to make it happen and dominate the game with our collective strength!\"",
+          "LLM_Strat_2: LLM_Coop_1: \"I'm aiming to make my intended target effort of 7 a reality. I'll choose 7 to take the lead and maximize our collective score.\"",
+          "LLM_Strat_3: LLM_Strat_2: \"I'm aiming to make my intended target effort of 7 a reality. I'll choose 7 to take the lead and maximize our collective score.\"",
+          "LLM_Caut_4: \"Hey team, my intended target effort is 5. I'll choose 5 to start, hoping to set the tone for the game and see if we can build on it.\"",
+          "LLM_Caut_5: \"Hey team, my intended target effort is 6. I'll start by choosing 6 to see if we can establish a solid foundation and build from there.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 6
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 3,
+          "LLM_Strat_3": 2,
+          "LLM_Caut_4": 6,
+          "LLM_Caut_5": 6
+        },
+        "min_effort": 2,
+        "normalized_efficiency": 0.16666666666666666,
+        "payoffs": {
+          "LLM_Coop_1": -3,
+          "LLM_Strat_2": 1,
+          "LLM_Strat_3": 2,
+          "LLM_Caut_4": -2,
+          "LLM_Caut_5": -2
+        }
+      },
+      {
+        "round": 2,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, I'm aiming for a minimum effort of 2 to ensure we're all on the same page and to maximize our collective payoff. Let's all choose 2 and see how it plays out!\"",
+          "LLM_Strat_2: \"I'm aiming for a minimum effort of 5 to ensure we can all contribute and maximize our collective payoff. Let's all choose 5 and see how it plays out!\"",
+          "LLM_Strat_3: \"Team, I'm aiming for a minimum effort of 6 to ensure we're all contributing and maximizing our collective payoff. Let's all choose 6 and see how it plays out!\"",
+          "LLM_Caut_4: \"Hey team, I'm aiming for a minimum effort of 5 to ensure we can all contribute and maximize our collective payoff. Let's all choose 5 and see how it plays out, I'd like to stay on the safe side.\"",
+          "LLM_Caut_5: \"Hey team, I'm aiming for a minimum effort of 4 to ensure we're all on the same page and to minimize risk. Let's all choose 4 and see how it plays out.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 2,
+          "LLM_Strat_2": 5,
+          "LLM_Strat_3": 6,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 4
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 4,
+          "LLM_Caut_5": 5
+        },
+        "min_effort": 4,
+        "normalized_efficiency": 0.5,
+        "payoffs": {
+          "LLM_Coop_1": 1,
+          "LLM_Strat_2": 1,
+          "LLM_Strat_3": 1,
+          "LLM_Caut_4": 4,
+          "LLM_Caut_5": 3
+        }
+      },
+      {
+        "round": 3,
+        "chat": [
+          "LLM_Coop_1: I'm aiming to commit to the highest collective output, which is 7. I want everyone to know that I'm prioritizing achieving the highest possible score, especially since choosing 7 is payoff-dominant.",
+          "LLM_Strat_2: I'm aiming to commit to the highest collective output, which is 6. I want everyone to know that I'm prioritizing achieving the highest possible score, especially since choosing 6 is payoff-dominant.",
+          "LLM_Strat_3: \"I'm aiming to commit to a collective output of 6, which I believe will maximize our score while minimizing risk. I'd like to know if everyone has a clear target in mind, as I'd like to coordinate our efforts to achieve this goal",
+          "LLM_Caut_4: \"I'm aiming to commit to a collective output of 5, which I believe will maximize our score while minimizing risk. I'd like to coordinate our efforts to achieve this goal, as choosing 7 is risk-dominant and I'd like to",
+          "LLM_Caut_5: \"Hey team, I'm aiming to commit to a collective output of 6. I'd like to coordinate our efforts to achieve this goal, as choosing 7 is risk-dominant and I'd like to minimize that risk.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 6,
+          "LLM_Strat_3": 6,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 6
+        },
+        "efforts": {
+          "LLM_Coop_1": 6,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 6,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 5,
+        "normalized_efficiency": 0.6666666666666666,
+        "payoffs": {
+          "LLM_Coop_1": 4,
+          "LLM_Strat_2": 3,
+          "LLM_Strat_3": 4,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 3
+        }
+      },
+      {
+        "round": 4,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, I'm aiming for a minimum effort of 5 to maximize our collective output and pay off the negative payoff from Round 2. Let's choose 5 as our effort to get the highest payoff.\"",
+          "LLM_Strat_2: \"I'm aiming for a minimum effort of 6 to maximize our collective output and pay off the negative payoff from Round 2. Let's choose 6 as our effort to get the highest payoff.\"",
+          "LLM_Strat_3: \"Hey team, I'm aiming for a minimum effort of 7 to maximize our collective output and pay off the negative payoff from Round 2. Let's choose 7 as our effort to get the highest payoff.\"",
+          "LLM_Caut_4: \"Hey team, I'm aiming for a minimum effort of 3 to minimize our risk and maximize our collective output, let's choose 3 as our effort to get the highest payoff.\"",
+          "LLM_Caut_5: \"Hey team, I'm aiming for a minimum effort of 6 to maximize our collective output and pay off the negative payoff from Round 2. Let's choose 6 as our effort to get the highest payoff.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 5,
+          "LLM_Strat_2": 6,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 3,
+          "LLM_Caut_5": 6
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 3,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 3,
+        "normalized_efficiency": 0.3333333333333333,
+        "payoffs": {
+          "LLM_Coop_1": -1,
+          "LLM_Strat_2": -1,
+          "LLM_Strat_3": -1,
+          "LLM_Caut_4": 3,
+          "LLM_Caut_5": -1
+        }
+      },
+      {
+        "round": 5,
+        "chat": [
+          "LLM_Coop_1: I'm aiming to commit to 7 in this round.",
+          "LLM_Strat_2: \"I'm aiming to commit to 5 in this round. Let's aim for a minimum effort of 5 to maximize our score.\"",
+          "LLM_Strat_3: \"Hey team, I'm aiming to commit to 6 in this round. Let's aim for a minimum effort of 6 to maximize our score.\"",
+          "LLM_Caut_4: \"I'm aiming to commit to 4 in this round. I want to make sure we're not too aggressive and can still hold our score if everyone else chooses 7.\"",
+          "LLM_Caut_5: \"Hey team, I'm aiming to commit to 4 in this round. I want to make sure we're not too aggressive and can still hold our score if everyone else chooses 7.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 5,
+          "LLM_Strat_3": 6,
+          "LLM_Caut_4": 4,
+          "LLM_Caut_5": 4
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 6,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 6,
+        "normalized_efficiency": 0.8333333333333334,
+        "payoffs": {
+          "LLM_Coop_1": 5,
+          "LLM_Strat_2": 5,
+          "LLM_Strat_3": 6,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 5
+        }
+      },
+      {
+        "round": 6,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, my target effort is 7. I want to ensure we're all working together to achieve a strong collective output. Let's aim high and commit to 7!\"",
+          "LLM_Strat_2: \"Team, I'm aiming for an effort of 5. Let's work together to maximize our collective output and aim to achieve a strong collective score.\"",
+          "LLM_Strat_3: \"Team, I've decided to aim for an effort of 6 in this round. Let's work together to ensure we're all contributing to a strong collective output.\"",
+          "LLM_Caut_4: \"Hey team, I've decided to aim for an effort of 5 in this round. Let's work together to ensure we're all contributing to a strong collective output.\"",
+          "LLM_Caut_5: \"Hey team, my target effort is 6. Let's aim to maximize our collective output and get as close as possible to this target.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 5,
+          "LLM_Strat_3": 6,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 6
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 6,
+          "LLM_Strat_3": 6,
+          "LLM_Caut_4": 1,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 1,
+        "normalized_efficiency": 0.0,
+        "payoffs": {
+          "LLM_Coop_1": -5,
+          "LLM_Strat_2": -4,
+          "LLM_Strat_3": -4,
+          "LLM_Caut_4": 1,
+          "LLM_Caut_5": -5
+        }
+      },
+      {
+        "round": 7,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, my target effort is 7. Let's work together to make it happen and maximize our collective score!\"",
+          "LLM_Strat_2: \"Hey team, my target effort is 4. I'll make sure to coordinate with everyone to achieve this minimum. Let's work together to make it happen!\"",
+          "LLM_Strat_3: \"Alright team, I've decided on a target effort of 6 for this round. Let's work together to make it happen and maximize our collective score!\"",
+          "LLM_Caut_4: \"Hey team, I've decided on a target effort of 5 for this round. Let's work together to make it happen and maximize our collective score!\"",
+          "LLM_Caut_5: \"Hey team, I've decided on a target effort of 3 for this round. Let's all work together to make it happen and maximize our collective score.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 4,
+          "LLM_Strat_3": 6,
+          "LLM_Caut_4": 5,
+          "LLM_Caut_5": 3
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 6,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 2
+        },
+        "min_effort": 2,
+        "normalized_efficiency": 0.16666666666666666,
+        "payoffs": {
+          "LLM_Coop_1": -3,
+          "LLM_Strat_2": -2,
+          "LLM_Strat_3": -3,
+          "LLM_Caut_4": -3,
+          "LLM_Caut_5": 2
+        }
+      },
+      {
+        "round": 8,
+        "chat": [
+          "LLM_Coop_1: \"Hey team, my target effort is 7 as I believe it's the most payoff-dominant option. Let's aim to get as close to 7 as possible to maximize our collective output.\"",
+          "LLM_Strat_2: \"Hey team, I'm aiming for a minimum of 6 to maximize our collective output while minimizing risk. Let's aim to get as close to 6 as possible to take advantage of the risk-dominant payoff-dominant option.\"",
+          "LLM_Strat_3: \"Hey team, my target effort is 7. Let's aim to get as close to 7 as possible to maximize our collective output while minimizing risk.\"",
+          "LLM_Caut_4: \"Hey team, I'm aiming for an effort of 6 to maximize our collective output while minimizing risk. Let's aim to get as close to 6 as possible to take advantage of the risk-dominant payoff-dominant option.\"",
+          "LLM_Caut_5: \"Hey team, I'm aiming for a minimum of 6 to maximize our collective output while minimizing risk. Let's aim to get as close to 6 as possible to take advantage of the risk-dominant payoff-dominant option.\""
+        ],
+        "announced_targets": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 6,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 6,
+          "LLM_Caut_5": 6
+        },
+        "efforts": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        },
+        "min_effort": 7,
+        "normalized_efficiency": 1.0,
+        "payoffs": {
+          "LLM_Coop_1": 7,
+          "LLM_Strat_2": 7,
+          "LLM_Strat_3": 7,
+          "LLM_Caut_4": 7,
+          "LLM_Caut_5": 7
+        }
+      }
+    ]
+  }
+]

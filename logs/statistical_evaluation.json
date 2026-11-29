@@ -1,0 +1,276 @@
+{
+  "phase2": {
+    "summaries": [
+      {
+        "composition": "All Optimistic",
+        "group_size": 5,
+        "efficiency_stats": {
+          "n": 30,
+          "mean": 0.9748,
+          "sd": 0.0064,
+          "ci95_low": 0.9725,
+          "ci95_high": 0.9771
+        }
+      },
+      {
+        "composition": "All Adaptive",
+        "group_size": 5,
+        "efficiency_stats": {
+          "n": 30,
+          "mean": 0.0726,
+          "sd": 0.0918,
+          "ci95_low": 0.0397,
+          "ci95_high": 0.1054
+        }
+      },
+      {
+        "composition": "Mixed (40% Opt / 40% Adap / 20% Caut)",
+        "group_size": 5,
+        "efficiency_stats": {
+          "n": 30,
+          "mean": 0.079,
+          "sd": 0.1004,
+          "ci95_low": 0.0431,
+          "ci95_high": 0.1149
+        }
+      },
+      {
+        "composition": "All Cautious",
+        "group_size": 5,
+        "efficiency_stats": {
+          "n": 30,
+          "mean": 0.0284,
+          "sd": 0.0453,
+          "ci95_low": 0.0122,
+          "ci95_high": 0.0447
+        }
+      },
+      {
+        "composition": "All Optimistic",
+        "group_size": 10,
+        "efficiency_stats": {
+          "n": 30,
+          "mean": 0.9572,
+          "sd": 0.0116,
+          "ci95_low": 0.9531,
+          "ci95_high": 0.9614
+        }
+      },
+      {
+        "composition": "All Adaptive",
+        "group_size": 10,
+        "efficiency_stats": {
+          "n": 30,
+          "mean": 0.0117,
+          "sd": 0.0234,
+          "ci95_low": 0.0033,
+          "ci95_high": 0.02
+        }
+      },
+      {
+        "composition": "Mixed (40% Opt / 40% Adap / 20% Caut)",
+        "group_size": 10,
+        "efficiency_stats": {
+          "n": 30,
+          "mean": 0.0077,
+          "sd": 0.0183,
+          "ci95_low": 0.0011,
+          "ci95_high": 0.0142
+        }
+      },
+      {
+        "composition": "All Cautious",
+        "group_size": 10,
+        "efficiency_stats": {
+          "n": 30,
+          "mean": 0.0043,
+          "sd": 0.0101,
+          "ci95_low": 0.0007,
+          "ci95_high": 0.008
+        }
+      },
+      {
+        "composition": "All Optimistic",
+        "group_size": 15,
+        "efficiency_stats": {
+          "n": 30,
+          "mean": 0.9418,
+          "sd": 0.0117,
+          "ci95_low": 0.9376,
+          "ci95_high": 0.946
+        }
+      },
+      {
+        "composition": "All Adaptive",
+        "group_size": 15,
+        "efficiency_stats": {
+          "n": 30,
+          "mean": 0.0012,
+          "sd": 0.004,
+          "ci95_low": -0.0002,
+          "ci95_high": 0.0026
+        }
+      },
+      {
+        "composition": "Mixed (40% Opt / 40% Adap / 20% Caut)",
+        "group_size": 15,
+        "efficiency_stats": {
+          "n": 30,
+          "mean": 0.0061,
+          "sd": 0.0281,
+          "ci95_low": -0.004,
+          "ci95_high": 0.0162
+        }
+      },
+      {
+        "composition": "All Cautious",
+        "group_size": 15,
+        "efficiency_stats": {
+          "n": 30,
+          "mean": 0.0003,
+          "sd": 0.001,
+          "ci95_low": -0.0,
+          "ci95_high": 0.0007
+        }
+      }
+    ],
+    "scaling_tests": [
+      {
+        "comparison": "All Optimistic: N=5 vs N=15",
+        "U_statistic": 900.0,
+        "p_value": 0.0,
+        "significant_005": true,
+        "rank_biserial_r": 1.0,
+        "effect_magnitude": "Large"
+      },
+      {
+        "comparison": "All Adaptive: N=5 vs N=15",
+        "U_statistic": 727.0,
+        "p_value": 4e-06,
+        "significant_005": true,
+        "rank_biserial_r": 0.6156,
+        "effect_magnitude": "Large"
+      },
+      {
+        "comparison": "Mixed (40% Opt / 40% Adap / 20% Caut): N=5 vs N=15",
+        "U_statistic": 717.0,
+        "p_value": 7e-06,
+        "significant_005": true,
+        "rank_biserial_r": 0.5933,
+        "effect_magnitude": "Large"
+      },
+      {
+        "comparison": "All Cautious: N=5 vs N=15",
+        "U_statistic": 666.0,
+        "p_value": 0.000112,
+        "significant_005": true,
+        "rank_biserial_r": 0.48,
+        "effect_magnitude": "Medium"
+      }
+    ]
+  },
+  "phase3": {
+    "summaries": [
+      {
+        "config": "LLM Neutral (No Comm)",
+        "efficiency_stats": {
+          "n": 24,
+          "mean": 0.6389,
+          "sd": 0.4102,
+          "ci95_low": 0.4748,
+          "ci95_high": 0.803
+        },
+        "payoff_stats": {
+          "n": 24,
+          "mean": 3.2583,
+          "sd": 4.2665,
+          "ci95_low": 1.5514,
+          "ci95_high": 4.9653
+        }
+      },
+      {
+        "config": "LLM Neutral (With Comm)",
+        "efficiency_stats": {
+          "n": 24,
+          "mean": 0.4931,
+          "sd": 0.3661,
+          "ci95_low": 0.3466,
+          "ci95_high": 0.6395
+        },
+        "payoff_stats": {
+          "n": 24,
+          "mean": 1.9917,
+          "sd": 3.6411,
+          "ci95_low": 0.5349,
+          "ci95_high": 3.4484
+        }
+      },
+      {
+        "config": "Hybrid (LLM+Rule)",
+        "efficiency_stats": {
+          "n": 24,
+          "mean": 0.0347,
+          "sd": 0.1202,
+          "ci95_low": -0.0134,
+          "ci95_high": 0.0828
+        },
+        "payoff_stats": {
+          "n": 24,
+          "mean": -1.15,
+          "sd": 1.3217,
+          "ci95_low": -1.6788,
+          "ci95_high": -0.6212
+        }
+      },
+      {
+        "config": "Robustness: Named Game",
+        "efficiency_stats": {
+          "n": 24,
+          "mean": 0.5,
+          "sd": 0.3297,
+          "ci95_low": 0.3681,
+          "ci95_high": 0.6319
+        },
+        "payoff_stats": {
+          "n": 24,
+          "mean": 1.9583,
+          "sd": 3.3466,
+          "ci95_low": 0.6194,
+          "ci95_high": 3.2973
+        }
+      }
+    ],
+    "pairwise_tests": [
+      {
+        "hypothesis": "H1: Communication Effect on Payoff",
+        "A": "LLM Neutral (With Comm)",
+        "B": "LLM Neutral (No Comm)",
+        "U_statistic": 244.5,
+        "p_value": 0.369092,
+        "significant_005": false,
+        "rank_biserial_r": -0.151,
+        "effect_magnitude": "Small"
+      },
+      {
+        "hypothesis": "H2: Hybrid vs. Pure LLM Payoff",
+        "A": "Hybrid (LLM+Rule)",
+        "B": "LLM Neutral (With Comm)",
+        "U_statistic": 154.5,
+        "p_value": 0.005929,
+        "significant_005": true,
+        "rank_biserial_r": -0.4635,
+        "effect_magnitude": "Medium"
+      },
+      {
+        "hypothesis": "H3: Prompt Framing Sensitivity (Robustness)",
+        "A": "Robustness: Named Game",
+        "B": "LLM Neutral (With Comm)",
+        "U_statistic": 276.0,
+        "p_value": 0.811881,
+        "significant_005": false,
+        "rank_biserial_r": -0.0417,
+        "effect_magnitude": "Negligible"
+      }
+    ]
+  }
+}
