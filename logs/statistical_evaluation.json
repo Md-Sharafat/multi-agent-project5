@@ -223,138 +223,138 @@
     "descriptives": [
       {
         "config": "LLM Neutral (No Comm)",
-        "hypothesis_role": "H2_Baseline",
+        "hypothesis_role": "H1_Baseline",
         "efficiency": {
           "n_runs": 10,
-          "mean": 0.6104,
-          "sd": 0.2885,
-          "median": 0.6354,
-          "iqr": 0.1927,
+          "mean": 0.4938,
+          "sd": 0.1638,
+          "median": 0.5,
+          "iqr": 0.2344,
           "ci_95": [
-            0.404,
-            0.8168
+            0.3766,
+            0.6109
           ]
         },
         "payoff": {
           "n_runs": 10,
-          "mean": 3.015,
-          "sd": 2.8983,
-          "median": 3.2125,
-          "iqr": 2.0312,
+          "mean": 1.785,
+          "sd": 1.6396,
+          "median": 1.8625,
+          "iqr": 2.3,
           "ci_95": [
-            0.9417,
-            5.0883
+            0.6121,
+            2.9579
           ]
         },
         "mean_consistency_pct": null
       },
       {
         "config": "LLM Neutral (With Comm)",
-        "hypothesis_role": "H2_Treatment_And_Baseline",
+        "hypothesis_role": "H1_Treatment_And_H3_Control",
         "efficiency": {
           "n_runs": 10,
-          "mean": 0.3396,
-          "sd": 0.1784,
-          "median": 0.3229,
-          "iqr": 0.2708,
+          "mean": 0.4083,
+          "sd": 0.1243,
+          "median": 0.3854,
+          "iqr": 0.1615,
           "ci_95": [
-            0.2119,
-            0.4672
+            0.3194,
+            0.4973
           ]
         },
         "payoff": {
           "n_runs": 10,
-          "mean": 0.6325,
-          "sd": 1.6596,
-          "median": 0.5625,
-          "iqr": 2.4063,
+          "mean": 1.3525,
+          "sd": 1.2446,
+          "median": 1.1625,
+          "iqr": 1.3188,
           "ci_95": [
-            -0.5547,
-            1.8197
+            0.4622,
+            2.2428
           ]
         },
-        "mean_consistency_pct": 48.75
+        "mean_consistency_pct": 49.5
       },
       {
         "config": "Hybrid (LLM+Rule)",
-        "hypothesis_role": "H3_Bottleneck_Vulnerability",
+        "hypothesis_role": "Aux_Bottleneck_Vulnerability",
         "efficiency": {
           "n_runs": 10,
-          "mean": 0.0833,
-          "sd": 0.1584,
-          "median": 0.0,
-          "iqr": 0.1042,
+          "mean": 0.0958,
+          "sd": 0.1081,
+          "median": 0.0521,
+          "iqr": 0.1979,
           "ci_95": [
-            -0.0299,
-            0.1966
+            0.0185,
+            0.1732
           ]
         },
         "payoff": {
           "n_runs": 10,
-          "mean": -0.875,
-          "sd": 1.2174,
-          "median": -1.2,
-          "iqr": 0.3813,
+          "mean": -0.8375,
+          "sd": 0.9529,
+          "median": -1.025,
+          "iqr": 1.6187,
           "ci_95": [
-            -1.7458,
-            -0.0042
+            -1.5192,
+            -0.1558
           ]
         },
-        "mean_consistency_pct": 60.833333333333336
+        "mean_consistency_pct": 58.33333333333333
       },
       {
         "config": "Controlled Shock (Drop at R4)",
         "hypothesis_role": "H3_Shock_Recovery",
         "efficiency": {
           "n_runs": 10,
-          "mean": 0.3521,
-          "sd": 0.1018,
-          "median": 0.3542,
-          "iqr": 0.1198,
+          "mean": 0.3396,
+          "sd": 0.1541,
+          "median": 0.3229,
+          "iqr": 0.1875,
           "ci_95": [
-            0.2793,
-            0.4249
+            0.2294,
+            0.4498
           ]
         },
         "payoff": {
           "n_runs": 10,
-          "mean": 0.925,
-          "sd": 0.9174,
-          "median": 1.0,
-          "iqr": 1.2687,
+          "mean": 0.5275,
+          "sd": 1.439,
+          "median": 0.6375,
+          "iqr": 1.7188,
           "ci_95": [
-            0.2687,
-            1.5813
+            -0.5019,
+            1.5569
           ]
         },
-        "mean_consistency_pct": 47.69230769230769
+        "mean_consistency_pct": 44.61538461538462
       },
       {
         "config": "Robustness: Named Game",
         "hypothesis_role": "Robustness_Prompt_Framing",
         "efficiency": {
           "n_runs": 10,
-          "mean": 0.6021,
-          "sd": 0.1172,
-          "median": 0.6042,
-          "iqr": 0.1198,
+          "mean": 0.5792,
+          "sd": 0.1669,
+          "median": 0.5833,
+          "iqr": 0.1979,
           "ci_95": [
-            0.5182,
-            0.6859
+            0.4598,
+            0.6986
           ]
         },
         "payoff": {
           "n_runs": 10,
-          "mean": 3.0625,
-          "sd": 1.1163,
-          "median": 3.0875,
-          "iqr": 1.225,
+          "mean": 2.845,
+          "sd": 1.6818,
+          "median": 2.8875,
+          "iqr": 1.9563,
           "ci_95": [
-            2.2639,
-            3.8611
+            1.6419,
+            4.0481
           ]
         },
-        "mean_consistency_pct": 52.75
+        "mean_consistency_pct": 54.832995951417004
       }
     ],
     "pairwise_tests": [
@@ -362,137 +362,137 @@
         "Hypothesis / Test": "H1: Communication Effect (Cheap Talk)",
         "Metric": "Normalized Efficiency",
         "Group A": "LLM Neutral (With Comm) (n=10)",
-        "Mean A": 0.34,
+        "Mean A": 0.408,
         "Group B": "LLM Neutral (No Comm) (n=10)",
-        "Mean B": 0.61,
-        "U": 19.0,
-        "p_value": 0.02094,
-        "Effect Size (r)": -0.62,
-        "Significant (alpha=0.05)": true,
-        "p_adjusted_holm": 0.06282,
+        "Mean B": 0.494,
+        "U": 33.5,
+        "p_value": 0.2256,
+        "Effect Size (r)": -0.33,
+        "Significant (alpha=0.05)": false,
+        "p_adjusted_holm": 0.63483,
         "Significant_Holm (alpha=0.05)": false
       },
       {
         "Hypothesis / Test": "H1: Communication Effect (Cheap Talk)",
         "Metric": "Mean Payoff",
         "Group A": "LLM Neutral (With Comm) (n=10)",
-        "Mean A": 0.632,
+        "Mean A": 1.353,
         "Group B": "LLM Neutral (No Comm) (n=10)",
-        "Mean B": 3.015,
-        "U": 20.0,
-        "p_value": 0.02575,
-        "Effect Size (r)": -0.6,
-        "Significant (alpha=0.05)": true,
-        "p_adjusted_holm": 0.07725,
-        "Significant_Holm (alpha=0.05)": false
-      },
-      {
-        "Hypothesis / Test": "H3: Controlled Shock vs. No-Shock Control",
-        "Metric": "Normalized Efficiency",
-        "Group A": "LLM Neutral (With Comm) (n=10)",
-        "Mean A": 0.34,
-        "Group B": "Controlled Shock (Drop at R4) (n=10)",
-        "Mean B": 0.352,
-        "U": 46.5,
-        "p_value": 0.8202,
-        "Effect Size (r)": -0.07,
-        "Significant (alpha=0.05)": false,
-        "p_adjusted_holm": 0.8202,
-        "Significant_Holm (alpha=0.05)": false
-      },
-      {
-        "Hypothesis / Test": "H3: Controlled Shock vs. No-Shock Control",
-        "Metric": "Mean Payoff",
-        "Group A": "LLM Neutral (With Comm) (n=10)",
-        "Mean A": 0.632,
-        "Group B": "Controlled Shock (Drop at R4) (n=10)",
-        "Mean B": 0.925,
+        "Mean B": 1.785,
         "U": 43.0,
-        "p_value": 0.62305,
+        "p_value": 0.62278,
         "Effect Size (r)": -0.14,
         "Significant (alpha=0.05)": false,
-        "p_adjusted_holm": 0.62305,
+        "p_adjusted_holm": 0.62278,
+        "Significant_Holm (alpha=0.05)": false
+      },
+      {
+        "Hypothesis / Test": "H3: Controlled Shock vs. No-Shock Control",
+        "Metric": "Normalized Efficiency",
+        "Group A": "LLM Neutral (With Comm) (n=10)",
+        "Mean A": 0.408,
+        "Group B": "Controlled Shock (Drop at R4) (n=10)",
+        "Mean B": 0.34,
+        "U": 67.0,
+        "p_value": 0.21161,
+        "Effect Size (r)": 0.34,
+        "Significant (alpha=0.05)": false,
+        "p_adjusted_holm": 0.63483,
+        "Significant_Holm (alpha=0.05)": false
+      },
+      {
+        "Hypothesis / Test": "H3: Controlled Shock vs. No-Shock Control",
+        "Metric": "Mean Payoff",
+        "Group A": "LLM Neutral (With Comm) (n=10)",
+        "Mean A": 1.353,
+        "Group B": "Controlled Shock (Drop at R4) (n=10)",
+        "Mean B": 0.528,
+        "U": 66.0,
+        "p_value": 0.24079,
+        "Effect Size (r)": 0.32,
+        "Significant (alpha=0.05)": false,
+        "p_adjusted_holm": 0.48158,
         "Significant_Holm (alpha=0.05)": false
       },
       {
         "Hypothesis / Test": "Aux: Hybrid Bottleneck Vulnerability",
         "Metric": "Normalized Efficiency",
         "Group A": "LLM Neutral (With Comm) (n=10)",
-        "Mean A": 0.34,
+        "Mean A": 0.408,
         "Group B": "Hybrid (LLM+Rule) (n=10)",
-        "Mean B": 0.083,
-        "U": 89.0,
-        "p_value": 0.00315,
-        "Effect Size (r)": 0.78,
+        "Mean B": 0.096,
+        "U": 99.0,
+        "p_value": 0.00022,
+        "Effect Size (r)": 0.98,
         "Significant (alpha=0.05)": true,
-        "p_adjusted_holm": 0.01575,
+        "p_adjusted_holm": 0.0011,
         "Significant_Holm (alpha=0.05)": true
       },
       {
         "Hypothesis / Test": "Aux: Hybrid Bottleneck Vulnerability",
         "Metric": "Mean Payoff",
         "Group A": "LLM Neutral (With Comm) (n=10)",
-        "Mean A": 0.632,
+        "Mean A": 1.353,
         "Group B": "Hybrid (LLM+Rule) (n=10)",
-        "Mean B": -0.875,
-        "U": 77.0,
-        "p_value": 0.04507,
-        "Effect Size (r)": 0.54,
+        "Mean B": -0.838,
+        "U": 92.5,
+        "p_value": 0.00148,
+        "Effect Size (r)": 0.85,
         "Significant (alpha=0.05)": true,
-        "p_adjusted_holm": 0.09014,
-        "Significant_Holm (alpha=0.05)": false
+        "p_adjusted_holm": 0.00592,
+        "Significant_Holm (alpha=0.05)": true
       },
       {
         "Hypothesis / Test": "Robustness: Prompt Framing & Info",
         "Metric": "Normalized Efficiency",
         "Group A": "LLM Neutral (With Comm) (n=10)",
-        "Mean A": 0.34,
+        "Mean A": 0.408,
         "Group B": "Robustness: Named Game (n=10)",
-        "Mean B": 0.602,
-        "U": 11.0,
-        "p_value": 0.00357,
-        "Effect Size (r)": -0.78,
+        "Mean B": 0.579,
+        "U": 20.5,
+        "p_value": 0.02825,
+        "Effect Size (r)": -0.59,
         "Significant (alpha=0.05)": true,
-        "p_adjusted_holm": 0.01575,
-        "Significant_Holm (alpha=0.05)": true
+        "p_adjusted_holm": 0.113,
+        "Significant_Holm (alpha=0.05)": false
       },
       {
         "Hypothesis / Test": "Robustness: Prompt Framing & Info",
         "Metric": "Mean Payoff",
         "Group A": "LLM Neutral (With Comm) (n=10)",
-        "Mean A": 0.632,
+        "Mean A": 1.353,
         "Group B": "Robustness: Named Game (n=10)",
-        "Mean B": 3.063,
-        "U": 12.0,
-        "p_value": 0.00459,
-        "Effect Size (r)": -0.76,
+        "Mean B": 2.845,
+        "U": 23.0,
+        "p_value": 0.04499,
+        "Effect Size (r)": -0.54,
         "Significant (alpha=0.05)": true,
-        "p_adjusted_holm": 0.01836,
-        "Significant_Holm (alpha=0.05)": true
+        "p_adjusted_holm": 0.13497,
+        "Significant_Holm (alpha=0.05)": false
       },
       {
         "Hypothesis / Test": "H3b: Post-Shock Window (R5\u2013R8) vs. Control",
         "Metric": "Normalized Efficiency",
         "Group A": "Shock Post-R4 (R5\u2013R8) (n=10)",
-        "Mean A": 0.475,
+        "Mean A": 0.383,
         "Group B": "Control (R5\u2013R8) (n=10)",
-        "Mean B": 0.346,
-        "U": 66.0,
-        "p_value": 0.24026,
-        "Effect Size (r)": 0.32,
+        "Mean B": 0.438,
+        "U": 35.5,
+        "p_value": 0.28865,
+        "Effect Size (r)": -0.29,
         "Significant (alpha=0.05)": false,
-        "p_adjusted_holm": 0.48052,
+        "p_adjusted_holm": 0.63483,
         "Significant_Holm (alpha=0.05)": false
       }
     ],
     "shock_recovery_analysis": {
       "condition": "Controlled Shock (Drop at R4)",
       "n_runs": 10,
-      "pre_shock_mean_r1_r3": 0.3056,
-      "post_shock_mean_r5_r8": 0.475,
-      "control_post_mean_r5_r8": 0.3458,
-      "wilcoxon_stat": 5.0,
-      "p_value": 0.01953,
+      "pre_shock_mean_r1_r3": 0.3944,
+      "post_shock_mean_r5_r8": 0.3833,
+      "control_post_mean_r5_r8": 0.4375,
+      "wilcoxon_stat": 26.0,
+      "p_value": 0.92188,
       "recovered_to_pre_shock": true
     }
   }
