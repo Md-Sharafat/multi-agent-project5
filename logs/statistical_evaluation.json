@@ -161,7 +161,7 @@
     ],
     "scaling_tests": [
       {
-        "Hypothesis / Test": "H1 Scaling (All Adaptive: N=5 vs N=15)",
+        "Hypothesis / Test": "H2 Scaling (All Adaptive: N=5 vs N=15)",
         "Metric": "Normalized Efficiency",
         "Group A": "N=5 (n=30)",
         "Mean A": 0.073,
@@ -170,10 +170,12 @@
         "U": 727.0,
         "p_value": 0.0,
         "Effect Size (r)": 0.616,
-        "Significant (alpha=0.05)": true
+        "Significant (alpha=0.05)": true,
+        "p_adjusted_holm": 0.0,
+        "Significant_Holm (alpha=0.05)": true
       },
       {
-        "Hypothesis / Test": "H1 Scaling (All Cautious: N=5 vs N=15)",
+        "Hypothesis / Test": "H2 Scaling (All Cautious: N=5 vs N=15)",
         "Metric": "Normalized Efficiency",
         "Group A": "N=5 (n=30)",
         "Mean A": 0.028,
@@ -182,10 +184,12 @@
         "U": 666.0,
         "p_value": 0.00011,
         "Effect Size (r)": 0.48,
-        "Significant (alpha=0.05)": true
+        "Significant (alpha=0.05)": true,
+        "p_adjusted_holm": 0.00011,
+        "Significant_Holm (alpha=0.05)": true
       },
       {
-        "Hypothesis / Test": "H1 Scaling (All Optimistic: N=5 vs N=15)",
+        "Hypothesis / Test": "H2 Scaling (All Optimistic: N=5 vs N=15)",
         "Metric": "Normalized Efficiency",
         "Group A": "N=5 (n=30)",
         "Mean A": 0.975,
@@ -194,10 +198,12 @@
         "U": 900.0,
         "p_value": 0.0,
         "Effect Size (r)": 1.0,
-        "Significant (alpha=0.05)": true
+        "Significant (alpha=0.05)": true,
+        "p_adjusted_holm": 0.0,
+        "Significant_Holm (alpha=0.05)": true
       },
       {
-        "Hypothesis / Test": "H1 Scaling (Mixed (40% Opt / 40% Adap / 20% Caut): N=5 vs N=15)",
+        "Hypothesis / Test": "H2 Scaling (Mixed (40% Opt / 40% Adap / 20% Caut): N=5 vs N=15)",
         "Metric": "Normalized Efficiency",
         "Group A": "N=5 (n=30)",
         "Mean A": 0.079,
@@ -206,7 +212,9 @@
         "U": 717.0,
         "p_value": 1e-05,
         "Effect Size (r)": 0.593,
-        "Significant (alpha=0.05)": true
+        "Significant (alpha=0.05)": true,
+        "p_adjusted_holm": 2e-05,
+        "Significant_Holm (alpha=0.05)": true
       }
     ]
   },
@@ -351,7 +359,7 @@
     ],
     "pairwise_tests": [
       {
-        "Hypothesis / Test": "H2: Cheap Talk Effect",
+        "Hypothesis / Test": "H1: Communication Effect (Cheap Talk)",
         "Metric": "Normalized Efficiency",
         "Group A": "LLM Neutral (With Comm) (n=10)",
         "Mean A": 0.34,
@@ -360,10 +368,12 @@
         "U": 19.0,
         "p_value": 0.02094,
         "Effect Size (r)": -0.62,
-        "Significant (alpha=0.05)": true
+        "Significant (alpha=0.05)": true,
+        "p_adjusted_holm": 0.06282,
+        "Significant_Holm (alpha=0.05)": false
       },
       {
-        "Hypothesis / Test": "H2: Cheap Talk Effect",
+        "Hypothesis / Test": "H1: Communication Effect (Cheap Talk)",
         "Metric": "Mean Payoff",
         "Group A": "LLM Neutral (With Comm) (n=10)",
         "Mean A": 0.632,
@@ -372,34 +382,12 @@
         "U": 20.0,
         "p_value": 0.02575,
         "Effect Size (r)": -0.6,
-        "Significant (alpha=0.05)": true
+        "Significant (alpha=0.05)": true,
+        "p_adjusted_holm": 0.07725,
+        "Significant_Holm (alpha=0.05)": false
       },
       {
-        "Hypothesis / Test": "H3a: Hybrid Bottleneck Vulnerability",
-        "Metric": "Normalized Efficiency",
-        "Group A": "LLM Neutral (With Comm) (n=10)",
-        "Mean A": 0.34,
-        "Group B": "Hybrid (LLM+Rule) (n=10)",
-        "Mean B": 0.083,
-        "U": 89.0,
-        "p_value": 0.00315,
-        "Effect Size (r)": 0.78,
-        "Significant (alpha=0.05)": true
-      },
-      {
-        "Hypothesis / Test": "H3a: Hybrid Bottleneck Vulnerability",
-        "Metric": "Mean Payoff",
-        "Group A": "LLM Neutral (With Comm) (n=10)",
-        "Mean A": 0.632,
-        "Group B": "Hybrid (LLM+Rule) (n=10)",
-        "Mean B": -0.875,
-        "U": 77.0,
-        "p_value": 0.04507,
-        "Effect Size (r)": 0.54,
-        "Significant (alpha=0.05)": true
-      },
-      {
-        "Hypothesis / Test": "H3b: Controlled Shock Impact",
+        "Hypothesis / Test": "H3: Controlled Shock vs. No-Shock Control",
         "Metric": "Normalized Efficiency",
         "Group A": "LLM Neutral (With Comm) (n=10)",
         "Mean A": 0.34,
@@ -408,10 +396,12 @@
         "U": 46.5,
         "p_value": 0.8202,
         "Effect Size (r)": -0.07,
-        "Significant (alpha=0.05)": false
+        "Significant (alpha=0.05)": false,
+        "p_adjusted_holm": 0.8202,
+        "Significant_Holm (alpha=0.05)": false
       },
       {
-        "Hypothesis / Test": "H3b: Controlled Shock Impact",
+        "Hypothesis / Test": "H3: Controlled Shock vs. No-Shock Control",
         "Metric": "Mean Payoff",
         "Group A": "LLM Neutral (With Comm) (n=10)",
         "Mean A": 0.632,
@@ -420,10 +410,40 @@
         "U": 43.0,
         "p_value": 0.62305,
         "Effect Size (r)": -0.14,
-        "Significant (alpha=0.05)": false
+        "Significant (alpha=0.05)": false,
+        "p_adjusted_holm": 0.62305,
+        "Significant_Holm (alpha=0.05)": false
       },
       {
-        "Hypothesis / Test": "Robustness: Neutral vs. Named Game",
+        "Hypothesis / Test": "Aux: Hybrid Bottleneck Vulnerability",
+        "Metric": "Normalized Efficiency",
+        "Group A": "LLM Neutral (With Comm) (n=10)",
+        "Mean A": 0.34,
+        "Group B": "Hybrid (LLM+Rule) (n=10)",
+        "Mean B": 0.083,
+        "U": 89.0,
+        "p_value": 0.00315,
+        "Effect Size (r)": 0.78,
+        "Significant (alpha=0.05)": true,
+        "p_adjusted_holm": 0.01575,
+        "Significant_Holm (alpha=0.05)": true
+      },
+      {
+        "Hypothesis / Test": "Aux: Hybrid Bottleneck Vulnerability",
+        "Metric": "Mean Payoff",
+        "Group A": "LLM Neutral (With Comm) (n=10)",
+        "Mean A": 0.632,
+        "Group B": "Hybrid (LLM+Rule) (n=10)",
+        "Mean B": -0.875,
+        "U": 77.0,
+        "p_value": 0.04507,
+        "Effect Size (r)": 0.54,
+        "Significant (alpha=0.05)": true,
+        "p_adjusted_holm": 0.09014,
+        "Significant_Holm (alpha=0.05)": false
+      },
+      {
+        "Hypothesis / Test": "Robustness: Prompt Framing & Info",
         "Metric": "Normalized Efficiency",
         "Group A": "LLM Neutral (With Comm) (n=10)",
         "Mean A": 0.34,
@@ -432,10 +452,12 @@
         "U": 11.0,
         "p_value": 0.00357,
         "Effect Size (r)": -0.78,
-        "Significant (alpha=0.05)": true
+        "Significant (alpha=0.05)": true,
+        "p_adjusted_holm": 0.01575,
+        "Significant_Holm (alpha=0.05)": true
       },
       {
-        "Hypothesis / Test": "Robustness: Neutral vs. Named Game",
+        "Hypothesis / Test": "Robustness: Prompt Framing & Info",
         "Metric": "Mean Payoff",
         "Group A": "LLM Neutral (With Comm) (n=10)",
         "Mean A": 0.632,
@@ -444,7 +466,23 @@
         "U": 12.0,
         "p_value": 0.00459,
         "Effect Size (r)": -0.76,
-        "Significant (alpha=0.05)": true
+        "Significant (alpha=0.05)": true,
+        "p_adjusted_holm": 0.01836,
+        "Significant_Holm (alpha=0.05)": true
+      },
+      {
+        "Hypothesis / Test": "H3b: Post-Shock Window (R5\u2013R8) vs. Control",
+        "Metric": "Normalized Efficiency",
+        "Group A": "Shock Post-R4 (R5\u2013R8) (n=10)",
+        "Mean A": 0.475,
+        "Group B": "Control (R5\u2013R8) (n=10)",
+        "Mean B": 0.346,
+        "U": 66.0,
+        "p_value": 0.24026,
+        "Effect Size (r)": 0.32,
+        "Significant (alpha=0.05)": false,
+        "p_adjusted_holm": 0.48052,
+        "Significant_Holm (alpha=0.05)": false
       }
     ],
     "shock_recovery_analysis": {
@@ -452,6 +490,7 @@
       "n_runs": 10,
       "pre_shock_mean_r1_r3": 0.3056,
       "post_shock_mean_r5_r8": 0.475,
+      "control_post_mean_r5_r8": 0.3458,
       "wilcoxon_stat": 5.0,
       "p_value": 0.01953,
       "recovered_to_pre_shock": true

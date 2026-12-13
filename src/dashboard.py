@@ -1,5 +1,6 @@
 import os
 import json
+import numpy as np
 import pandas as pd
 import streamlit as st
 from environment import MinimumEffortGame
@@ -14,7 +15,7 @@ st.set_page_config(
 st.title("Minimum-Effort Coordination Game: Multi-Agent Dashboard")
 st.caption(
     "WK2616 Multi-Agent Systems (Project 5) — Equilibrium Selection, Group Scaling (N=5,10,15), "
-    "Cheap Talk Consistency & Statistical Validation"
+    "Cheap Talk, Shock Recovery & Statistical Validation"
 )
 
 PHASE2_PATH = "logs/phase2_batch_results.json"
@@ -51,17 +52,17 @@ if mode == "Run Live Demo (Fast)":
     if st.sidebar.button("Run Simulation", type="primary"):
         if group_type == "5 Mixed LLMs":
             agents = [
-                LLMAgent("LLM_Coop_1", persona="cooperative", neutral_framing=neutral_prompt, num_thread=3),
-                LLMAgent("LLM_Strat_2", persona="strategic", neutral_framing=neutral_prompt, num_thread=3),
-                LLMAgent("LLM_Strat_3", persona="strategic", neutral_framing=neutral_prompt, num_thread=3),
-                LLMAgent("LLM_Caut_4", persona="cautious", neutral_framing=neutral_prompt, num_thread=3),
-                LLMAgent("LLM_Caut_5", persona="cautious", neutral_framing=neutral_prompt, num_thread=3),
+                LLMAgent("LLM_Coop_1", persona="cooperative", neutral_framing=neutral_prompt, num_thread=3, seed=101),
+                LLMAgent("LLM_Strat_2", persona="strategic", neutral_framing=neutral_prompt, num_thread=3, seed=102),
+                LLMAgent("LLM_Strat_3", persona="strategic", neutral_framing=neutral_prompt, num_thread=3, seed=103),
+                LLMAgent("LLM_Caut_4", persona="cautious", neutral_framing=neutral_prompt, num_thread=3, seed=104),
+                LLMAgent("LLM_Caut_5", persona="cautious", neutral_framing=neutral_prompt, num_thread=3, seed=105),
             ]
         else:
             agents = [
-                LLMAgent("LLM_Coop_1", persona="cooperative", neutral_framing=neutral_prompt, num_thread=3),
-                LLMAgent("LLM_Strat_2", persona="strategic", neutral_framing=neutral_prompt, num_thread=3),
-                LLMAgent("LLM_Strat_3", persona="strategic", neutral_framing=neutral_prompt, num_thread=3),
+                LLMAgent("LLM_Coop_1", persona="cooperative", neutral_framing=neutral_prompt, num_thread=3, seed=101),
+                LLMAgent("LLM_Strat_2", persona="strategic", neutral_framing=neutral_prompt, num_thread=3, seed=102),
+                LLMAgent("LLM_Strat_3", persona="strategic", neutral_framing=neutral_prompt, num_thread=3, seed=103),
                 CautiousAgent("Rule_Caut_1"),
                 CautiousAgent("Rule_Caut_2"),
             ]
@@ -129,7 +130,6 @@ if mode == "Run Live Demo (Fast)":
         phase3_data = [st.session_state["live_result"]] + phase3_data
 
 # --- MAIN TABS ---
-
 tab1, tab2, tab3 = st.tabs(
     [
         "1. LLM Coordination, Shock & Chat Inspector",
@@ -204,6 +204,27 @@ with tab1:
                     comp_df.set_index("Configuration")[["Mean Min Effort", "Mean Payoff"]],
                     stack=False,
                 )
+
+            # Dedicated H3 Shock vs. No-Shock Trajectory Chart
+            by_cfg_map = {r["config"]: r for r in phase3_data}
+            if "Controlled Shock (Drop at R4)" in by_cfg_map and "LLM Neutral (With Comm)" in by_cfg_map:
+                st.subheader("H3: Controlled Effort-Drop Recovery (Round-by-Round Efficiency, n=10 Runs)")
+                shock_trials = by_cfg_map["Controlled Shock (Drop at R4)"].get("trials", [])
+                ctrl_trials = by_cfg_map["LLM Neutral (With Comm)"].get("trials", [])
+                if shock_trials and ctrl_trials:
+                    num_r = len(shock_trials[0]["transcript"])
+                    traj_rows = []
+                    for r_idx in range(num_r):
+                        s_eff = float(np.mean([t["transcript"][r_idx]["normalized_efficiency"] for t in shock_trials]))
+                        c_eff = float(np.mean([t["transcript"][r_idx]["normalized_efficiency"] for t in ctrl_trials]))
+                        traj_rows.append(
+                            {
+                                "Round": r_idx + 1,
+                                "Controlled Shock (Drop at R4)": round(s_eff, 3),
+                                "No-Shock Control (With Comm)": round(c_eff, 3),
+                            }
+                        )
+                    st.line_chart(pd.DataFrame(traj_rows).set_index("Round"))
 
             st.divider()
 
@@ -282,7 +303,7 @@ with tab1:
 # TAB 2: PHASE 2 GROUP SIZE SCALING (30 RUNS x 50 ROUNDS)
 # ==============================================================================
 with tab2:
-    st.subheader("Phase 2 Baseline: Group Size Scaling Effect (30 Runs × 50 Rounds)")
+    st.subheader("Phase 2 Baseline (H2): Group Size Scaling Effect (30 Runs × 50 Rounds)")
     if not phase2_data:
         st.warning("No Phase 2 batch logs found. Run `python src/orchestrator.py` first.")
     else:
@@ -334,30 +355,38 @@ with tab2:
         st.bar_chart(pivot_df, stack=False)
 
 # ==============================================================================
-# TAB 3: PHASE 4 STATISTICAL VALIDATION & FULL LLM AUDIT LOGS
+# TAB 3: STATISTICAL VALIDATION & FULL LLM AUDIT LOGS
 # ==============================================================================
 with tab3:
-    st.subheader("Non-Parametric Hypothesis Tests (Mann-Whitney U & Effect Sizes)")
+    st.subheader("Non-Parametric Hypothesis Tests (Mann-Whitney U, Wilcoxon & Holm-Bonferroni)")
     if not stats_data:
         st.warning("No statistical report found. Run `python src/evaluate_stats.py` first.")
     else:
         col_s1, col_s2 = st.columns(2)
         with col_s1:
-            st.markdown("**Phase 2: Group Size Scaling (N=5 vs. N=15 Efficiency)**")
+            st.markdown("**Phase 2 (H2): Group Size Scaling (N=5 vs. N=15 Efficiency)**")
             p2_tests = stats_data.get("phase2", {}).get("scaling_tests", [])
             if p2_tests:
                 st.dataframe(pd.DataFrame(p2_tests), use_container_width=True, hide_index=True)
 
         with col_s2:
-            st.markdown("**Phase 3: Controlled LLM & Prompt Robustness Tests**")
+            st.markdown("**Phase 3 (H1, H3, Auxiliary & Framing): Run-Level Tests**")
             p3_tests = stats_data.get("phase3", {}).get("pairwise_tests", [])
             if p3_tests:
                 st.dataframe(pd.DataFrame(p3_tests), use_container_width=True, hide_index=True)
 
+        shock_rec = stats_data.get("phase3", {}).get("shock_recovery_analysis")
+        if shock_rec:
+            st.markdown("**H3 Within-Condition Shock Recovery (Wilcoxon Signed-Rank: R1–R3 vs. R5–R8)**")
+            st.dataframe(pd.DataFrame([shock_rec]), use_container_width=True, hide_index=True)
+
     st.divider()
     st.subheader("Full Prompt, Reasoning & Parameter Audit Inspector (Requirement 9)")
     if not audit_data:
-        st.info("No audit logs found in `logs/phase3_full_audit_logs.json`.")
+        st.warning(
+            "Audit log file is currently empty (`[]`). The `interaction_logs` collection bug has been "
+            "patched in `src/phase3_orchestrator.py`; re-running Phase 3 will populate full records."
+        )
     else:
         st.caption(f"Total recorded LLM API interactions: {len(audit_data)}")
         configs_avail = sorted(list({item.get("config", "Unknown") for item in audit_data}))

@@ -28,26 +28,45 @@ def extract_announced_target(message: str):
     return None
 
 
-def build_agent_group(group_type: str, neutral_framing: bool):
-    """Construct a fixed N=5 agent group for controlled single-factor experiments."""
+def build_agent_group(group_type: str, neutral_framing: bool, seed: int):
+    """Construct a fixed N=5 agent group with deterministic per-agent Ollama seeds."""
     if group_type == "pure_llm":
         return [
-            LLMAgent("LLM_Coop_1", persona="cooperative", neutral_framing=neutral_framing, num_thread=3),
-            LLMAgent("LLM_Strat_2", persona="strategic", neutral_framing=neutral_framing, num_thread=3),
-            LLMAgent("LLM_Strat_3", persona="strategic", neutral_framing=neutral_framing, num_thread=3),
-            LLMAgent("LLM_Caut_4", persona="cautious", neutral_framing=neutral_framing, num_thread=3),
-            LLMAgent("LLM_Caut_5", persona="cautious", neutral_framing=neutral_framing, num_thread=3),
+            LLMAgent("LLM_Coop_1", persona="cooperative", neutral_framing=neutral_framing, num_thread=3, seed=seed * 10 + 1),
+            LLMAgent("LLM_Strat_2", persona="strategic", neutral_framing=neutral_framing, num_thread=3, seed=seed * 10 + 2),
+            LLMAgent("LLM_Strat_3", persona="strategic", neutral_framing=neutral_framing, num_thread=3, seed=seed * 10 + 3),
+            LLMAgent("LLM_Caut_4", persona="cautious", neutral_framing=neutral_framing, num_thread=3, seed=seed * 10 + 4),
+            LLMAgent("LLM_Caut_5", persona="cautious", neutral_framing=neutral_framing, num_thread=3, seed=seed * 10 + 5),
         ]
     elif group_type == "hybrid":
         return [
-            LLMAgent("LLM_Coop_1", persona="cooperative", neutral_framing=neutral_framing, num_thread=3),
-            LLMAgent("LLM_Strat_2", persona="strategic", neutral_framing=neutral_framing, num_thread=3),
-            LLMAgent("LLM_Strat_3", persona="strategic", neutral_framing=neutral_framing, num_thread=3),
+            LLMAgent("LLM_Coop_1", persona="cooperative", neutral_framing=neutral_framing, num_thread=3, seed=seed * 10 + 1),
+            LLMAgent("LLM_Strat_2", persona="strategic", neutral_framing=neutral_framing, num_thread=3, seed=seed * 10 + 2),
+            LLMAgent("LLM_Strat_3", persona="strategic", neutral_framing=neutral_framing, num_thread=3, seed=seed * 10 + 3),
             CautiousAgent("Rule_Caut_1"),
             CautiousAgent("Rule_Caut_2"),
         ]
     else:
         raise ValueError(f"Unknown group_type: {group_type}")
+
+
+def drain_agent_audit_logs(agents, config_name: str, run_id: int, seed: int, audit_logs: list):
+    """Collect and clear interaction_logs from all LLM agents so no audit record is lost."""
+    if audit_logs is None:
+        return
+    for agent in agents:
+        if hasattr(agent, "interaction_logs") and agent.interaction_logs:
+            for entry in agent.interaction_logs:
+                record = dict(entry)
+                record.update(
+                    {
+                        "config": config_name,
+                        "run_id": run_id,
+                        "seed": seed,
+                    }
+                )
+                audit_logs.append(record)
+            agent.interaction_logs.clear()
 
 
 def run_single_trial(
@@ -67,7 +86,7 @@ def run_single_trial(
     random.seed(seed)
     np.random.seed(seed)
 
-    agents = build_agent_group(group_type, neutral_framing)
+    agents = build_agent_group(group_type, neutral_framing, seed=seed)
     game = MinimumEffortGame(group_size=len(agents))
     transcript = []
 
@@ -88,19 +107,6 @@ def run_single_trial(
                     if target is not None:
                         announced_targets[agent.name] = target
 
-                    if audit_logs is not None and hasattr(agent, "last_audit"):
-                        entry = dict(agent.last_audit)
-                        entry.update(
-                            {
-                                "config": config_name,
-                                "run_id": run_id,
-                                "round": r,
-                                "phase": "communication",
-                                "seed": seed,
-                            }
-                        )
-                        audit_logs.append(entry)
-
         # 2. Simultaneous Effort Choice
         efforts = {}
         for agent in agents:
@@ -108,18 +114,6 @@ def run_single_trial(
                 chosen = agent.choose_effort(
                     game.history, chat_log=chat_log if enable_comm else None
                 )
-                if audit_logs is not None and hasattr(agent, "last_audit"):
-                    entry = dict(agent.last_audit)
-                    entry.update(
-                        {
-                            "config": config_name,
-                            "run_id": run_id,
-                            "round": r,
-                            "phase": "action",
-                            "seed": seed,
-                        }
-                    )
-                    audit_logs.append(entry)
             else:
                 chosen = agent.choose_effort(game.history)
 
@@ -135,6 +129,9 @@ def run_single_trial(
                 consistency_total += 1
                 if chosen == announced_targets[agent.name]:
                     consistency_matches += 1
+
+        # Drain full interaction_logs (communication + decision + fallbacks) for this round
+        drain_agent_audit_logs(agents, config_name, run_id, seed, audit_logs)
 
         # 3. Payoff Resolution
         res = game.calculate_payoffs(efforts)
@@ -168,7 +165,6 @@ def run_single_trial(
         else None
     )
 
-    # Pre-shock vs. Post-shock recovery metrics (useful for shock & baseline comparison)
     pre_eff = float(np.mean([s["normalized_efficiency"] for s in transcript if s["round"] < 4]))
     post_eff = float(np.mean([s["normalized_efficiency"] for s in transcript if s["round"] > 4]))
 
@@ -223,10 +219,14 @@ def generate_comparison_chart(results: list):
 def main():
     os.makedirs("logs", exist_ok=True)
 
+    # Original R1 Hypothesis Alignment:
+    # H1: Communication improves coordination
+    # H2: Larger groups experience more coordination failure (Phase 2)
+    # H3: A single effort drop causes persistent low coordination
     conditions = [
         {
             "config": "LLM Neutral (No Comm)",
-            "hypothesis_role": "H2_Baseline",
+            "hypothesis_role": "H1_Baseline",
             "enable_comm": False,
             "neutral_framing": True,
             "group_type": "pure_llm",
@@ -234,7 +234,7 @@ def main():
         },
         {
             "config": "LLM Neutral (With Comm)",
-            "hypothesis_role": "H2_Treatment_And_Baseline",
+            "hypothesis_role": "H1_Treatment_And_H3_Control",
             "enable_comm": True,
             "neutral_framing": True,
             "group_type": "pure_llm",
@@ -242,7 +242,7 @@ def main():
         },
         {
             "config": "Hybrid (LLM+Rule)",
-            "hypothesis_role": "H3_Bottleneck_Vulnerability",
+            "hypothesis_role": "Aux_Bottleneck_Vulnerability",
             "enable_comm": True,
             "neutral_framing": True,
             "group_type": "hybrid",
@@ -349,7 +349,7 @@ def main():
 
     with open(AUDIT_LOGS_PATH, "w", encoding="utf-8") as f:
         json.dump(all_audit_logs, f, indent=2)
-    print(f"[SUCCESS] Audit logs saved to: {AUDIT_LOGS_PATH}")
+    print(f"[SUCCESS] Audit logs saved to: {AUDIT_LOGS_PATH} ({len(all_audit_logs)} records)")
 
     generate_comparison_chart(all_results)
     print(f"Total Phase 3 runtime: {(time.time() - start_time) / 60:.1f} minutes.")

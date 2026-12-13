@@ -42,14 +42,41 @@ def descriptive_stats(values):
     }
 
 
+def apply_holm_correction(test_rows, metric_filter=None):
+    """Apply Holm-Bonferroni multiple-testing correction across a family of hypothesis tests."""
+    indices = [
+        i for i, r in enumerate(test_rows)
+        if metric_filter is None or r.get("Metric") == metric_filter
+    ]
+    if not indices:
+        return test_rows
+
+    p_vals = [test_rows[i]["p_value"] for i in indices]
+    m = len(p_vals)
+    order = np.argsort(p_vals)
+
+    adjusted = [0.0] * m
+    running_max = 0.0
+    for rank, idx_in_p in enumerate(order):
+        adj_p = min(1.0, p_vals[idx_in_p] * (m - rank))
+        running_max = max(running_max, adj_p)
+        adjusted[idx_in_p] = round(float(running_max), 5)
+
+    for idx_in_p, row_idx in enumerate(indices):
+        adj_val = adjusted[idx_in_p]
+        test_rows[row_idx]["p_adjusted_holm"] = adj_val
+        test_rows[row_idx]["Significant_Holm (alpha=0.05)"] = bool(adj_val < 0.05)
+
+    return test_rows
+
+
 def mann_whitney_test(label, group_a_name, values_a, group_b_name, values_b, metric_name):
-    """Two-sided Mann-Whitney U test with Rank-Biserial correlation r = 1 - (2U)/(n1*n2)."""
+    """Two-sided Mann-Whitney U test with Rank-Biserial correlation r = (2U)/(n1*n2) - 1."""
     a = np.asarray(values_a, dtype=float)
     b = np.asarray(values_b, dtype=float)
     n1, n2 = len(a), len(b)
 
     u_stat, p_val = stats.mannwhitneyu(a, b, alternative="two-sided")
-    # Rank-biserial correlation: +1 means all values in A > B; -1 means all values in A < B
     r_rb = float((2.0 * u_stat) / (n1 * n2) - 1.0)
 
     return {
@@ -90,7 +117,7 @@ def extract_phase2_run_efficiencies(entry):
 
 
 def evaluate_phase2(phase2_data):
-    """Evaluate H1: Group Size Scaling (N=5 vs. N=10 vs. N=15) on independent runs."""
+    """Evaluate R1 H2: Group Size Scaling (N=5 vs. N=10 vs. N=15) on independent runs."""
     descriptives = []
     by_comp_and_n = {}
 
@@ -110,7 +137,7 @@ def evaluate_phase2(phase2_data):
     for comp in compositions:
         if (comp, 5) in by_comp_and_n and (comp, 15) in by_comp_and_n:
             test_res = mann_whitney_test(
-                label=f"H1 Scaling ({comp}: N=5 vs N=15)",
+                label=f"H2 Scaling ({comp}: N=5 vs N=15)",
                 group_a_name="N=5",
                 values_a=by_comp_and_n[(comp, 5)],
                 group_b_name="N=15",
@@ -118,6 +145,8 @@ def evaluate_phase2(phase2_data):
                 metric_name="Normalized Efficiency",
             )
             scaling_tests.append(test_res)
+
+    apply_holm_correction(scaling_tests, metric_filter="Normalized Efficiency")
 
     return {
         "unit_of_analysis": "Independent simulation run mean (n=30 runs per configuration)",
@@ -127,7 +156,7 @@ def evaluate_phase2(phase2_data):
 
 
 def evaluate_phase3(phase3_data):
-    """Evaluate H2, H3a, H3b, and Prompt Robustness on independent run-level means."""
+    """Evaluate R1 H1, H3, Auxiliary Hybrid, and Prompt Framing on independent run-level means."""
     by_cfg = {entry["config"]: entry for entry in phase3_data}
     descriptives = []
 
@@ -176,47 +205,75 @@ def evaluate_phase3(phase3_data):
                 )
             )
 
-    # H2: Pre-round Cheap Talk Communication
+    # Original R1 H1: Pre-round Cheap Talk Communication
     add_pair(
-        "H2: Cheap Talk Effect",
+        "H1: Communication Effect (Cheap Talk)",
         "LLM Neutral (With Comm)",
         "LLM Neutral (No Comm)",
     )
 
-    # H3a: Hybrid Bottleneck Vulnerability (2 Rigid Rule Cautious Agents)
+    # Original R1 H3: Controlled Effort-Drop Overall Comparison
     add_pair(
-        "H3a: Hybrid Bottleneck Vulnerability",
-        "LLM Neutral (With Comm)",
-        "Hybrid (LLM+Rule)",
-    )
-
-    # H3b: Controlled Effort-Drop (Exogenous Shock at Round 4)
-    add_pair(
-        "H3b: Controlled Shock Impact",
+        "H3: Controlled Shock vs. No-Shock Control",
         "LLM Neutral (With Comm)",
         "Controlled Shock (Drop at R4)",
     )
 
-    # Robustness Check: Neutral Framing vs. Named Textbook Game
+    # Auxiliary Experiment: Hybrid Bottleneck Vulnerability (2 Rigid Rule Cautious Agents)
     add_pair(
-        "Robustness: Neutral vs. Named Game",
+        "Aux: Hybrid Bottleneck Vulnerability",
+        "LLM Neutral (With Comm)",
+        "Hybrid (LLM+Rule)",
+    )
+
+    # Robustness Check: Prompt Framing & Domain Information Sensitivity
+    add_pair(
+        "Robustness: Prompt Framing & Info",
         "LLM Neutral (With Comm)",
         "Robustness: Named Game",
     )
 
-    # Within-Condition Pre-Shock (R1-R3) vs. Post-Shock (R5-R8) Recovery Test
-    shock_recovery_analysis = None
+    # Post-Shock Window (Rounds 5-8) vs. No-Shock Control (Rounds 5-8) Mann-Whitney U
     shock_cfg = "Controlled Shock (Drop at R4)"
+    ctrl_cfg = "LLM Neutral (With Comm)"
+    if shock_cfg in by_cfg and ctrl_cfg in by_cfg:
+        shock_post = [t["post_shock_efficiency_r5_r8"] for t in by_cfg[shock_cfg]["trials"]]
+        ctrl_post = [t["post_shock_efficiency_r5_r8"] for t in by_cfg[ctrl_cfg]["trials"]]
+        pairwise_tests.append(
+            mann_whitney_test(
+                label="H3b: Post-Shock Window (R5–R8) vs. Control",
+                group_a_name="Shock Post-R4 (R5–R8)",
+                values_a=shock_post,
+                group_b_name="Control (R5–R8)",
+                values_b=ctrl_post,
+                metric_name="Normalized Efficiency",
+            )
+        )
+
+    apply_holm_correction(pairwise_tests, metric_filter="Normalized Efficiency")
+    apply_holm_correction(pairwise_tests, metric_filter="Mean Payoff")
+
+    # Within-Condition Pre-Shock (R1-R3) vs. Post-Shock (R5-R8) Wilcoxon Recovery Test
+    shock_recovery_analysis = None
     if shock_cfg in by_cfg:
         shock_trials = by_cfg[shock_cfg]["trials"]
         pre_vals = [t["pre_shock_efficiency_r1_r3"] for t in shock_trials]
         post_vals = [t["post_shock_efficiency_r5_r8"] for t in shock_trials]
         w_stat, w_pval = stats.wilcoxon(pre_vals, post_vals, alternative="two-sided")
+
+        ctrl_post_mean = None
+        if ctrl_cfg in by_cfg:
+            ctrl_post_mean = round(
+                float(np.mean([t["post_shock_efficiency_r5_r8"] for t in by_cfg[ctrl_cfg]["trials"]])),
+                4,
+            )
+
         shock_recovery_analysis = {
             "condition": shock_cfg,
             "n_runs": len(shock_trials),
             "pre_shock_mean_r1_r3": round(float(np.mean(pre_vals)), 4),
             "post_shock_mean_r5_r8": round(float(np.mean(post_vals)), 4),
+            "control_post_mean_r5_r8": ctrl_post_mean,
             "wilcoxon_stat": round(float(w_stat), 4),
             "p_value": round(float(w_pval), 5),
             "recovered_to_pre_shock": bool(np.mean(post_vals) >= 0.9 * np.mean(pre_vals)),
@@ -244,13 +301,13 @@ def main():
         json.dump(results, f, indent=2)
 
     print(f"[SUCCESS] Statistical evaluation saved to: {OUTPUT_PATH}\n")
-    print("=== PHASE 3 RUN-LEVEL HYPOTHESIS TESTS ===")
+    print("=== PHASE 3 RUN-LEVEL HYPOTHESIS TESTS (WITH HOLM-BONFERRONI) ===")
     for row in results["phase3"]["pairwise_tests"]:
         if row["Metric"] == "Normalized Efficiency":
             print(
-                f"{row['Hypothesis / Test']:38s} | "
+                f"{row['Hypothesis / Test']:42s} | "
                 f"{row['Mean A']:.3f} vs {row['Mean B']:.3f} | "
-                f"U={row['U']:5.1f}, p={row['p_value']:.5f}, r={row['Effect Size (r)']:+.3f}"
+                f"U={row['U']:5.1f}, p={row['p_value']:.5f}, p_holm={row['p_adjusted_holm']:.5f}, r={row['Effect Size (r)']:+.3f}"
             )
 
 

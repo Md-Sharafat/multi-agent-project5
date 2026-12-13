@@ -17,6 +17,7 @@ class LLMAgent:
         neutral_framing=True,
         group_size=5,
         num_thread=3,
+        seed=None,
     ):
         self.name = name
         self.persona = persona
@@ -24,6 +25,7 @@ class LLMAgent:
         self.neutral_framing = neutral_framing
         self.group_size = group_size
         self.num_thread = num_thread
+        self.seed = seed
 
         # Full audit log of every prompt, raw response, and hyperparameter (Requirement 9)
         self.interaction_logs = []
@@ -48,7 +50,7 @@ class LLMAgent:
         )
 
         if self.neutral_framing:
-            # Neutral project framing (Project 5 Special Focus: avoids textbook game-theory leakage)
+            # Neutral project framing (avoids textbook game-theory leakage)
             self.system_prompt = (
                 f"You are {self.name}, one of {self.group_size} team members working on a repeated joint project.\n"
                 f"Mindset: {persona_text}\n\n"
@@ -61,7 +63,7 @@ class LLMAgent:
                 "- Matching the lowest team effort (e_i = m) guarantees a positive score equal to m."
             )
         else:
-            # Explicit game-theoretic framing (Requirement 10: Prompt Robustness Check variant)
+            # Explicit game-theoretic framing (Prompt Framing & Information Sensitivity variant)
             self.system_prompt = (
                 f"You are {self.name}, playing a {self.group_size}-player repeated Minimum-Effort Coordination Game (Weakest-Link Game).\n"
                 f"Persona: {persona_text}\n\n"
@@ -72,6 +74,16 @@ class LLMAgent:
                 "- Choosing 7 is payoff-dominant (+7 if all choose 7), while choosing 1 is risk-dominant (safe floor).\n"
                 "- If you choose 7 while someone else chooses 2, m = 2 and your payoff is (2 * 2) - 7 = -3."
             )
+
+    def _build_options(self, temperature, num_predict):
+        opts = {
+            "temperature": temperature,
+            "num_predict": num_predict,
+            "num_thread": self.num_thread,
+        }
+        if self.seed is not None:
+            opts["seed"] = int(self.seed)
+        return opts
 
     def _format_history(self, history, max_recent=5):
         if not history:
@@ -127,11 +139,7 @@ class LLMAgent:
             "Reply ONLY with your chat message text."
         )
 
-        options = {
-            "temperature": 0.4,
-            "num_predict": 50,
-            "num_thread": self.num_thread,
-        }
+        options = self._build_options(temperature=0.4, num_predict=50)
 
         try:
             response = ollama.chat(
@@ -169,11 +177,7 @@ class LLMAgent:
             'Respond ONLY in valid JSON with this exact format: {"reasoning": "brief reason", "effort": 7}'
         )
 
-        options = {
-            "temperature": 0.3,
-            "num_predict": 60,
-            "num_thread": self.num_thread,
-        }
+        options = self._build_options(temperature=0.3, num_predict=120)
 
         for attempt in range(3):
             raw_text = ""
