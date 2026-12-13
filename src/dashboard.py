@@ -129,11 +129,12 @@ if mode == "Run Live Demo (Fast)":
         phase3_data = [st.session_state["live_result"]] + phase3_data
 
 # --- MAIN TABS ---
+
 tab1, tab2, tab3 = st.tabs(
     [
-        "1. Phase 3: LLM Coordination & Chat Inspector",
-        "2. Phase 2: Group Size Scaling (N=5, 10, 15)",
-        "3. Phase 4: Statistical Validation & Audit Logs",
+        "1. LLM Coordination, Shock & Chat Inspector",
+        "2. Group Size Scaling (N=5, 10, 15)",
+        "3. Statistical Validation & Audit Logs",
     ]
 )
 

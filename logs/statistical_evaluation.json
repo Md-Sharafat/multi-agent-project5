@@ -1,276 +1,460 @@
 {
   "phase2": {
-    "summaries": [
+    "unit_of_analysis": "Independent simulation run mean (n=30 runs per configuration)",
+    "descriptives": [
       {
+        "n_runs": 30,
+        "mean": 0.9748,
+        "sd": 0.0064,
+        "median": 0.975,
+        "iqr": 0.01,
+        "ci_95": [
+          0.9724,
+          0.9772
+        ],
         "composition": "All Optimistic",
-        "group_size": 5,
-        "efficiency_stats": {
-          "n": 30,
-          "mean": 0.9748,
-          "sd": 0.0064,
-          "ci95_low": 0.9725,
-          "ci95_high": 0.9771
-        }
+        "group_size": 5
       },
       {
+        "n_runs": 30,
+        "mean": 0.0726,
+        "sd": 0.0918,
+        "median": 0.0433,
+        "iqr": 0.1,
+        "ci_95": [
+          0.0383,
+          0.1068
+        ],
         "composition": "All Adaptive",
-        "group_size": 5,
-        "efficiency_stats": {
-          "n": 30,
-          "mean": 0.0726,
-          "sd": 0.0918,
-          "ci95_low": 0.0397,
-          "ci95_high": 0.1054
-        }
+        "group_size": 5
       },
       {
+        "n_runs": 30,
+        "mean": 0.079,
+        "sd": 0.1004,
+        "median": 0.0383,
+        "iqr": 0.1183,
+        "ci_95": [
+          0.0415,
+          0.1165
+        ],
         "composition": "Mixed (40% Opt / 40% Adap / 20% Caut)",
-        "group_size": 5,
-        "efficiency_stats": {
-          "n": 30,
-          "mean": 0.079,
-          "sd": 0.1004,
-          "ci95_low": 0.0431,
-          "ci95_high": 0.1149
-        }
+        "group_size": 5
       },
       {
+        "n_runs": 30,
+        "mean": 0.0284,
+        "sd": 0.0453,
+        "median": 0.0033,
+        "iqr": 0.0358,
+        "ci_95": [
+          0.0115,
+          0.0454
+        ],
         "composition": "All Cautious",
-        "group_size": 5,
-        "efficiency_stats": {
-          "n": 30,
-          "mean": 0.0284,
-          "sd": 0.0453,
-          "ci95_low": 0.0122,
-          "ci95_high": 0.0447
-        }
+        "group_size": 5
       },
       {
+        "n_runs": 30,
+        "mean": 0.9572,
+        "sd": 0.0116,
+        "median": 0.9583,
+        "iqr": 0.015,
+        "ci_95": [
+          0.9529,
+          0.9616
+        ],
         "composition": "All Optimistic",
-        "group_size": 10,
-        "efficiency_stats": {
-          "n": 30,
-          "mean": 0.9572,
-          "sd": 0.0116,
-          "ci95_low": 0.9531,
-          "ci95_high": 0.9614
-        }
+        "group_size": 10
       },
       {
+        "n_runs": 30,
+        "mean": 0.0117,
+        "sd": 0.0234,
+        "median": 0.0,
+        "iqr": 0.0083,
+        "ci_95": [
+          0.0029,
+          0.0204
+        ],
         "composition": "All Adaptive",
-        "group_size": 10,
-        "efficiency_stats": {
-          "n": 30,
-          "mean": 0.0117,
-          "sd": 0.0234,
-          "ci95_low": 0.0033,
-          "ci95_high": 0.02
-        }
+        "group_size": 10
       },
       {
+        "n_runs": 30,
+        "mean": 0.0077,
+        "sd": 0.0183,
+        "median": 0.0,
+        "iqr": 0.005,
+        "ci_95": [
+          0.0008,
+          0.0145
+        ],
         "composition": "Mixed (40% Opt / 40% Adap / 20% Caut)",
-        "group_size": 10,
-        "efficiency_stats": {
-          "n": 30,
-          "mean": 0.0077,
-          "sd": 0.0183,
-          "ci95_low": 0.0011,
-          "ci95_high": 0.0142
-        }
+        "group_size": 10
       },
       {
+        "n_runs": 30,
+        "mean": 0.0043,
+        "sd": 0.0101,
+        "median": 0.0,
+        "iqr": 0.0033,
+        "ci_95": [
+          0.0005,
+          0.0081
+        ],
         "composition": "All Cautious",
-        "group_size": 10,
-        "efficiency_stats": {
-          "n": 30,
-          "mean": 0.0043,
-          "sd": 0.0101,
-          "ci95_low": 0.0007,
-          "ci95_high": 0.008
-        }
+        "group_size": 10
       },
       {
+        "n_runs": 30,
+        "mean": 0.9418,
+        "sd": 0.0117,
+        "median": 0.9433,
+        "iqr": 0.0225,
+        "ci_95": [
+          0.9374,
+          0.9461
+        ],
         "composition": "All Optimistic",
-        "group_size": 15,
-        "efficiency_stats": {
-          "n": 30,
-          "mean": 0.9418,
-          "sd": 0.0117,
-          "ci95_low": 0.9376,
-          "ci95_high": 0.946
-        }
+        "group_size": 15
       },
       {
+        "n_runs": 30,
+        "mean": 0.0012,
+        "sd": 0.004,
+        "median": 0.0,
+        "iqr": 0.0,
+        "ci_95": [
+          -0.0003,
+          0.0027
+        ],
         "composition": "All Adaptive",
-        "group_size": 15,
-        "efficiency_stats": {
-          "n": 30,
-          "mean": 0.0012,
-          "sd": 0.004,
-          "ci95_low": -0.0002,
-          "ci95_high": 0.0026
-        }
+        "group_size": 15
       },
       {
+        "n_runs": 30,
+        "mean": 0.0061,
+        "sd": 0.0281,
+        "median": 0.0,
+        "iqr": 0.0,
+        "ci_95": [
+          -0.0044,
+          0.0166
+        ],
         "composition": "Mixed (40% Opt / 40% Adap / 20% Caut)",
-        "group_size": 15,
-        "efficiency_stats": {
-          "n": 30,
-          "mean": 0.0061,
-          "sd": 0.0281,
-          "ci95_low": -0.004,
-          "ci95_high": 0.0162
-        }
+        "group_size": 15
       },
       {
+        "n_runs": 30,
+        "mean": 0.0003,
+        "sd": 0.001,
+        "median": 0.0,
+        "iqr": 0.0,
+        "ci_95": [
+          -0.0,
+          0.0007
+        ],
         "composition": "All Cautious",
-        "group_size": 15,
-        "efficiency_stats": {
-          "n": 30,
-          "mean": 0.0003,
-          "sd": 0.001,
-          "ci95_low": -0.0,
-          "ci95_high": 0.0007
-        }
+        "group_size": 15
       }
     ],
     "scaling_tests": [
       {
-        "comparison": "All Optimistic: N=5 vs N=15",
-        "U_statistic": 900.0,
+        "Hypothesis / Test": "H1 Scaling (All Adaptive: N=5 vs N=15)",
+        "Metric": "Normalized Efficiency",
+        "Group A": "N=5 (n=30)",
+        "Mean A": 0.073,
+        "Group B": "N=15 (n=30)",
+        "Mean B": 0.001,
+        "U": 727.0,
         "p_value": 0.0,
-        "significant_005": true,
-        "rank_biserial_r": 1.0,
-        "effect_magnitude": "Large"
+        "Effect Size (r)": 0.616,
+        "Significant (alpha=0.05)": true
       },
       {
-        "comparison": "All Adaptive: N=5 vs N=15",
-        "U_statistic": 727.0,
-        "p_value": 4e-06,
-        "significant_005": true,
-        "rank_biserial_r": 0.6156,
-        "effect_magnitude": "Large"
+        "Hypothesis / Test": "H1 Scaling (All Cautious: N=5 vs N=15)",
+        "Metric": "Normalized Efficiency",
+        "Group A": "N=5 (n=30)",
+        "Mean A": 0.028,
+        "Group B": "N=15 (n=30)",
+        "Mean B": 0.0,
+        "U": 666.0,
+        "p_value": 0.00011,
+        "Effect Size (r)": 0.48,
+        "Significant (alpha=0.05)": true
       },
       {
-        "comparison": "Mixed (40% Opt / 40% Adap / 20% Caut): N=5 vs N=15",
-        "U_statistic": 717.0,
-        "p_value": 7e-06,
-        "significant_005": true,
-        "rank_biserial_r": 0.5933,
-        "effect_magnitude": "Large"
+        "Hypothesis / Test": "H1 Scaling (All Optimistic: N=5 vs N=15)",
+        "Metric": "Normalized Efficiency",
+        "Group A": "N=5 (n=30)",
+        "Mean A": 0.975,
+        "Group B": "N=15 (n=30)",
+        "Mean B": 0.942,
+        "U": 900.0,
+        "p_value": 0.0,
+        "Effect Size (r)": 1.0,
+        "Significant (alpha=0.05)": true
       },
       {
-        "comparison": "All Cautious: N=5 vs N=15",
-        "U_statistic": 666.0,
-        "p_value": 0.000112,
-        "significant_005": true,
-        "rank_biserial_r": 0.48,
-        "effect_magnitude": "Medium"
+        "Hypothesis / Test": "H1 Scaling (Mixed (40% Opt / 40% Adap / 20% Caut): N=5 vs N=15)",
+        "Metric": "Normalized Efficiency",
+        "Group A": "N=5 (n=30)",
+        "Mean A": 0.079,
+        "Group B": "N=15 (n=30)",
+        "Mean B": 0.006,
+        "U": 717.0,
+        "p_value": 1e-05,
+        "Effect Size (r)": 0.593,
+        "Significant (alpha=0.05)": true
       }
     ]
   },
   "phase3": {
-    "summaries": [
+    "unit_of_analysis": "Independent simulation run mean (n=10 runs per configuration)",
+    "descriptives": [
       {
         "config": "LLM Neutral (No Comm)",
-        "efficiency_stats": {
-          "n": 24,
-          "mean": 0.6389,
-          "sd": 0.4102,
-          "ci95_low": 0.4748,
-          "ci95_high": 0.803
+        "hypothesis_role": "H2_Baseline",
+        "efficiency": {
+          "n_runs": 10,
+          "mean": 0.6104,
+          "sd": 0.2885,
+          "median": 0.6354,
+          "iqr": 0.1927,
+          "ci_95": [
+            0.404,
+            0.8168
+          ]
         },
-        "payoff_stats": {
-          "n": 24,
-          "mean": 3.2583,
-          "sd": 4.2665,
-          "ci95_low": 1.5514,
-          "ci95_high": 4.9653
-        }
+        "payoff": {
+          "n_runs": 10,
+          "mean": 3.015,
+          "sd": 2.8983,
+          "median": 3.2125,
+          "iqr": 2.0312,
+          "ci_95": [
+            0.9417,
+            5.0883
+          ]
+        },
+        "mean_consistency_pct": null
       },
       {
         "config": "LLM Neutral (With Comm)",
-        "efficiency_stats": {
-          "n": 24,
-          "mean": 0.4931,
-          "sd": 0.3661,
-          "ci95_low": 0.3466,
-          "ci95_high": 0.6395
+        "hypothesis_role": "H2_Treatment_And_Baseline",
+        "efficiency": {
+          "n_runs": 10,
+          "mean": 0.3396,
+          "sd": 0.1784,
+          "median": 0.3229,
+          "iqr": 0.2708,
+          "ci_95": [
+            0.2119,
+            0.4672
+          ]
         },
-        "payoff_stats": {
-          "n": 24,
-          "mean": 1.9917,
-          "sd": 3.6411,
-          "ci95_low": 0.5349,
-          "ci95_high": 3.4484
-        }
+        "payoff": {
+          "n_runs": 10,
+          "mean": 0.6325,
+          "sd": 1.6596,
+          "median": 0.5625,
+          "iqr": 2.4063,
+          "ci_95": [
+            -0.5547,
+            1.8197
+          ]
+        },
+        "mean_consistency_pct": 48.75
       },
       {
         "config": "Hybrid (LLM+Rule)",
-        "efficiency_stats": {
-          "n": 24,
-          "mean": 0.0347,
-          "sd": 0.1202,
-          "ci95_low": -0.0134,
-          "ci95_high": 0.0828
+        "hypothesis_role": "H3_Bottleneck_Vulnerability",
+        "efficiency": {
+          "n_runs": 10,
+          "mean": 0.0833,
+          "sd": 0.1584,
+          "median": 0.0,
+          "iqr": 0.1042,
+          "ci_95": [
+            -0.0299,
+            0.1966
+          ]
         },
-        "payoff_stats": {
-          "n": 24,
-          "mean": -1.15,
-          "sd": 1.3217,
-          "ci95_low": -1.6788,
-          "ci95_high": -0.6212
-        }
+        "payoff": {
+          "n_runs": 10,
+          "mean": -0.875,
+          "sd": 1.2174,
+          "median": -1.2,
+          "iqr": 0.3813,
+          "ci_95": [
+            -1.7458,
+            -0.0042
+          ]
+        },
+        "mean_consistency_pct": 60.833333333333336
+      },
+      {
+        "config": "Controlled Shock (Drop at R4)",
+        "hypothesis_role": "H3_Shock_Recovery",
+        "efficiency": {
+          "n_runs": 10,
+          "mean": 0.3521,
+          "sd": 0.1018,
+          "median": 0.3542,
+          "iqr": 0.1198,
+          "ci_95": [
+            0.2793,
+            0.4249
+          ]
+        },
+        "payoff": {
+          "n_runs": 10,
+          "mean": 0.925,
+          "sd": 0.9174,
+          "median": 1.0,
+          "iqr": 1.2687,
+          "ci_95": [
+            0.2687,
+            1.5813
+          ]
+        },
+        "mean_consistency_pct": 47.69230769230769
       },
       {
         "config": "Robustness: Named Game",
-        "efficiency_stats": {
-          "n": 24,
-          "mean": 0.5,
-          "sd": 0.3297,
-          "ci95_low": 0.3681,
-          "ci95_high": 0.6319
+        "hypothesis_role": "Robustness_Prompt_Framing",
+        "efficiency": {
+          "n_runs": 10,
+          "mean": 0.6021,
+          "sd": 0.1172,
+          "median": 0.6042,
+          "iqr": 0.1198,
+          "ci_95": [
+            0.5182,
+            0.6859
+          ]
         },
-        "payoff_stats": {
-          "n": 24,
-          "mean": 1.9583,
-          "sd": 3.3466,
-          "ci95_low": 0.6194,
-          "ci95_high": 3.2973
-        }
+        "payoff": {
+          "n_runs": 10,
+          "mean": 3.0625,
+          "sd": 1.1163,
+          "median": 3.0875,
+          "iqr": 1.225,
+          "ci_95": [
+            2.2639,
+            3.8611
+          ]
+        },
+        "mean_consistency_pct": 52.75
       }
     ],
     "pairwise_tests": [
       {
-        "hypothesis": "H1: Communication Effect on Payoff",
-        "A": "LLM Neutral (With Comm)",
-        "B": "LLM Neutral (No Comm)",
-        "U_statistic": 244.5,
-        "p_value": 0.369092,
-        "significant_005": false,
-        "rank_biserial_r": -0.151,
-        "effect_magnitude": "Small"
+        "Hypothesis / Test": "H2: Cheap Talk Effect",
+        "Metric": "Normalized Efficiency",
+        "Group A": "LLM Neutral (With Comm) (n=10)",
+        "Mean A": 0.34,
+        "Group B": "LLM Neutral (No Comm) (n=10)",
+        "Mean B": 0.61,
+        "U": 19.0,
+        "p_value": 0.02094,
+        "Effect Size (r)": -0.62,
+        "Significant (alpha=0.05)": true
       },
       {
-        "hypothesis": "H2: Hybrid vs. Pure LLM Payoff",
-        "A": "Hybrid (LLM+Rule)",
-        "B": "LLM Neutral (With Comm)",
-        "U_statistic": 154.5,
-        "p_value": 0.005929,
-        "significant_005": true,
-        "rank_biserial_r": -0.4635,
-        "effect_magnitude": "Medium"
+        "Hypothesis / Test": "H2: Cheap Talk Effect",
+        "Metric": "Mean Payoff",
+        "Group A": "LLM Neutral (With Comm) (n=10)",
+        "Mean A": 0.632,
+        "Group B": "LLM Neutral (No Comm) (n=10)",
+        "Mean B": 3.015,
+        "U": 20.0,
+        "p_value": 0.02575,
+        "Effect Size (r)": -0.6,
+        "Significant (alpha=0.05)": true
       },
       {
-        "hypothesis": "H3: Prompt Framing Sensitivity (Robustness)",
-        "A": "Robustness: Named Game",
-        "B": "LLM Neutral (With Comm)",
-        "U_statistic": 276.0,
-        "p_value": 0.811881,
-        "significant_005": false,
-        "rank_biserial_r": -0.0417,
-        "effect_magnitude": "Negligible"
+        "Hypothesis / Test": "H3a: Hybrid Bottleneck Vulnerability",
+        "Metric": "Normalized Efficiency",
+        "Group A": "LLM Neutral (With Comm) (n=10)",
+        "Mean A": 0.34,
+        "Group B": "Hybrid (LLM+Rule) (n=10)",
+        "Mean B": 0.083,
+        "U": 89.0,
+        "p_value": 0.00315,
+        "Effect Size (r)": 0.78,
+        "Significant (alpha=0.05)": true
+      },
+      {
+        "Hypothesis / Test": "H3a: Hybrid Bottleneck Vulnerability",
+        "Metric": "Mean Payoff",
+        "Group A": "LLM Neutral (With Comm) (n=10)",
+        "Mean A": 0.632,
+        "Group B": "Hybrid (LLM+Rule) (n=10)",
+        "Mean B": -0.875,
+        "U": 77.0,
+        "p_value": 0.04507,
+        "Effect Size (r)": 0.54,
+        "Significant (alpha=0.05)": true
+      },
+      {
+        "Hypothesis / Test": "H3b: Controlled Shock Impact",
+        "Metric": "Normalized Efficiency",
+        "Group A": "LLM Neutral (With Comm) (n=10)",
+        "Mean A": 0.34,
+        "Group B": "Controlled Shock (Drop at R4) (n=10)",
+        "Mean B": 0.352,
+        "U": 46.5,
+        "p_value": 0.8202,
+        "Effect Size (r)": -0.07,
+        "Significant (alpha=0.05)": false
+      },
+      {
+        "Hypothesis / Test": "H3b: Controlled Shock Impact",
+        "Metric": "Mean Payoff",
+        "Group A": "LLM Neutral (With Comm) (n=10)",
+        "Mean A": 0.632,
+        "Group B": "Controlled Shock (Drop at R4) (n=10)",
+        "Mean B": 0.925,
+        "U": 43.0,
+        "p_value": 0.62305,
+        "Effect Size (r)": -0.14,
+        "Significant (alpha=0.05)": false
+      },
+      {
+        "Hypothesis / Test": "Robustness: Neutral vs. Named Game",
+        "Metric": "Normalized Efficiency",
+        "Group A": "LLM Neutral (With Comm) (n=10)",
+        "Mean A": 0.34,
+        "Group B": "Robustness: Named Game (n=10)",
+        "Mean B": 0.602,
+        "U": 11.0,
+        "p_value": 0.00357,
+        "Effect Size (r)": -0.78,
+        "Significant (alpha=0.05)": true
+      },
+      {
+        "Hypothesis / Test": "Robustness: Neutral vs. Named Game",
+        "Metric": "Mean Payoff",
+        "Group A": "LLM Neutral (With Comm) (n=10)",
+        "Mean A": 0.632,
+        "Group B": "Robustness: Named Game (n=10)",
+        "Mean B": 3.063,
+        "U": 12.0,
+        "p_value": 0.00459,
+        "Effect Size (r)": -0.76,
+        "Significant (alpha=0.05)": true
       }
-    ]
+    ],
+    "shock_recovery_analysis": {
+      "condition": "Controlled Shock (Drop at R4)",
+      "n_runs": 10,
+      "pre_shock_mean_r1_r3": 0.3056,
+      "post_shock_mean_r5_r8": 0.475,
+      "wilcoxon_stat": 5.0,
+      "p_value": 0.01953,
+      "recovered_to_pre_shock": true
+    }
   }
 }
