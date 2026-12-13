@@ -1,165 +1,258 @@
 import os
 import json
-import math
-import statistics
+import numpy as np
 from scipy import stats
 
-
-def summarize_sample(values):
-    n = len(values)
-    mean_val = statistics.mean(values)
-    sd_val = statistics.stdev(values) if n > 1 else 0.0
-    se_val = sd_val / math.sqrt(n) if n > 0 else 0.0
-    ci95 = 1.96 * se_val
-    return {
-        "n": n,
-        "mean": round(mean_val, 4),
-        "sd": round(sd_val, 4),
-        "ci95_low": round(mean_val - ci95, 4),
-        "ci95_high": round(mean_val + ci95, 4),
-    }
+PHASE2_PATH = "logs/phase2_batch_results.json"
+PHASE3_PATH = "logs/phase3_transcripts.json"
+OUTPUT_PATH = "logs/statistical_evaluation.json"
 
 
-def mann_whitney_with_effect_size(sample_a, sample_b):
-    """
-    Computes two-sided Mann-Whitney U test p-value and Rank-Biserial Correlation (r)
-    as the non-parametric effect size: r = 1 - (2U) / (n1 * n2).
-    """
-    n1, n2 = len(sample_a), len(sample_b)
-    if n1 == 0 or n2 == 0:
-        return None
-    u_stat, p_val = stats.mannwhitneyu(sample_a, sample_b, alternative="two-sided")
-    # Rank-biserial correlation in [-1, 1]; positive means sample_a > sample_b
-    rank_biserial_r = (2 * u_stat) / (n1 * n2) - 1
-    abs_r = abs(rank_biserial_r)
-    if abs_r >= 0.5:
-        magnitude = "Large"
-    elif abs_r >= 0.3:
-        magnitude = "Medium"
-    elif abs_r >= 0.1:
-        magnitude = "Small"
+def load_json(path):
+    if not os.path.exists(path):
+        raise FileNotFoundError(f"Required log file not found: {path}")
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def descriptive_stats(values):
+    """Compute Mean, SD, Median, IQR, and 95% CI for independent run-level observations."""
+    arr = np.asarray(values, dtype=float)
+    n = len(arr)
+    mean = float(np.mean(arr))
+    sd = float(np.std(arr, ddof=1)) if n > 1 else 0.0
+    median = float(np.median(arr))
+    iqr = float(np.percentile(arr, 75) - np.percentile(arr, 25)) if n > 1 else 0.0
+
+    if n > 1 and sd > 0:
+        se = sd / np.sqrt(n)
+        t_crit = stats.t.ppf(0.975, df=n - 1)
+        ci_low = float(mean - t_crit * se)
+        ci_high = float(mean + t_crit * se)
     else:
-        magnitude = "Negligible"
+        ci_low, ci_high = mean, mean
 
     return {
-        "U_statistic": round(float(u_stat), 4),
-        "p_value": round(float(p_val), 6),
-        "significant_005": bool(p_val < 0.05),
-        "rank_biserial_r": round(float(rank_biserial_r), 4),
-        "effect_magnitude": magnitude,
+        "n_runs": n,
+        "mean": round(mean, 4),
+        "sd": round(sd, 4),
+        "median": round(median, 4),
+        "iqr": round(iqr, 4),
+        "ci_95": [round(ci_low, 4), round(ci_high, 4)],
     }
 
 
-def evaluate_phase2(path="logs/phase2_batch_results.json"):
-    if not os.path.exists(path):
-        print(f"[SKIP] {path} not found.")
-        return None
+def mann_whitney_test(label, group_a_name, values_a, group_b_name, values_b, metric_name):
+    """Two-sided Mann-Whitney U test with Rank-Biserial correlation r = 1 - (2U)/(n1*n2)."""
+    a = np.asarray(values_a, dtype=float)
+    b = np.asarray(values_b, dtype=float)
+    n1, n2 = len(a), len(b)
 
-    with open(path, "r", encoding="utf-8") as f:
-        data = json.load(f)
+    u_stat, p_val = stats.mannwhitneyu(a, b, alternative="two-sided")
+    # Rank-biserial correlation: +1 means all values in A > B; -1 means all values in A < B
+    r_rb = float((2.0 * u_stat) / (n1 * n2) - 1.0)
 
-    print("\n" + "=" * 92)
-    print("PHASE 2 STATISTICAL EVALUATION (30 Runs x 50 Rounds — Group Size Scaling)")
-    print("=" * 92)
-    print(f"{'Composition':<38} | {'N':<3} | {'Efficiency Mean ± SD':<22} | {'95% CI':<18}")
-    print("-" * 92)
+    return {
+        "Hypothesis / Test": label,
+        "Metric": metric_name,
+        "Group A": f"{group_a_name} (n={n1})",
+        "Mean A": round(float(np.mean(a)), 3),
+        "Group B": f"{group_b_name} (n={n2})",
+        "Mean B": round(float(np.mean(b)), 3),
+        "U": round(float(u_stat), 2),
+        "p_value": round(float(p_val), 5),
+        "Effect Size (r)": round(r_rb, 3),
+        "Significant (alpha=0.05)": bool(p_val < 0.05),
+    }
 
-    lookup = {}
-    summary_rows = []
-    for entry in data:
+
+def extract_phase2_run_efficiencies(entry):
+    """Extract independent run-level mean normalized efficiencies from a Phase 2 batch entry."""
+    if "run_efficiencies" in entry:
+        return entry["run_efficiencies"]
+    if "trials" in entry:
+        return [
+            t.get("run_mean_efficiency", (t["avg_min_effort"] - 1.0) / 6.0)
+            for t in entry["trials"]
+        ]
+    if "runs" in entry:
+        out = []
+        for run in entry["runs"]:
+            if isinstance(run, dict) and "avg_min_effort" in run:
+                out.append((run["avg_min_effort"] - 1.0) / 6.0)
+            elif isinstance(run, list):
+                out.append(float(np.mean([(m - 1.0) / 6.0 for m in run])))
+        if out:
+            return out
+    raise KeyError(
+        f"Could not locate run-level efficiencies in Phase 2 entry for {entry.get('composition')}"
+    )
+
+
+def evaluate_phase2(phase2_data):
+    """Evaluate H1: Group Size Scaling (N=5 vs. N=10 vs. N=15) on independent runs."""
+    descriptives = []
+    by_comp_and_n = {}
+
+    for entry in phase2_data:
         comp = entry["composition"]
-        n_agents = entry["group_size"]
-        eff_vals = [t["avg_efficiency"] for t in entry["trials"]]
-        pay_vals = [t["avg_payoff"] for t in entry["trials"]]
-        lookup[(comp, n_agents)] = {"eff": eff_vals, "pay": pay_vals}
+        n_size = entry["group_size"]
+        run_effs = extract_phase2_run_efficiencies(entry)
+        by_comp_and_n[(comp, n_size)] = run_effs
 
-        s_eff = summarize_sample(eff_vals)
-        print(
-            f"{comp:<38} | {n_agents:<3} | {s_eff['mean']:.3f} ± {s_eff['sd']:.3f}          | "
-            f"[{s_eff['ci95_low']:.3f}, {s_eff['ci95_high']:.3f}]"
-        )
-        summary_rows.append({"composition": comp, "group_size": n_agents, "efficiency_stats": s_eff})
+        stats_dict = descriptive_stats(run_effs)
+        stats_dict["composition"] = comp
+        stats_dict["group_size"] = n_size
+        descriptives.append(stats_dict)
 
-    # Hypothesis Tests: Does scaling from N=5 to N=15 significantly reduce efficiency?
-    print("\n--- Hypothesis Tests: Group Size Scaling Effect (N=5 vs. N=15 Efficiency) ---")
     scaling_tests = []
-    for comp in ["All Optimistic", "All Adaptive", "Mixed (40% Opt / 40% Adap / 20% Caut)", "All Cautious"]:
-        if (comp, 5) in lookup and (comp, 15) in lookup:
-            res = mann_whitney_with_effect_size(lookup[(comp, 5)]["eff"], lookup[(comp, 15)]["eff"])
-            print(
-                f"{comp:<38} | U={res['U_statistic']:>6.1f} | p={res['p_value']:<8.5f} | "
-                f"r={res['rank_biserial_r']:+.3f} ({res['effect_magnitude']})"
+    compositions = sorted(list({entry["composition"] for entry in phase2_data}))
+    for comp in compositions:
+        if (comp, 5) in by_comp_and_n and (comp, 15) in by_comp_and_n:
+            test_res = mann_whitney_test(
+                label=f"H1 Scaling ({comp}: N=5 vs N=15)",
+                group_a_name="N=5",
+                values_a=by_comp_and_n[(comp, 5)],
+                group_b_name="N=15",
+                values_b=by_comp_and_n[(comp, 15)],
+                metric_name="Normalized Efficiency",
             )
-            scaling_tests.append({"comparison": f"{comp}: N=5 vs N=15", **res})
+            scaling_tests.append(test_res)
 
-    return {"summaries": summary_rows, "scaling_tests": scaling_tests}
+    return {
+        "unit_of_analysis": "Independent simulation run mean (n=30 runs per configuration)",
+        "descriptives": descriptives,
+        "scaling_tests": scaling_tests,
+    }
 
 
-def evaluate_phase3(path="logs/phase3_transcripts.json"):
-    if not os.path.exists(path):
-        print(f"[SKIP] {path} not found.")
-        return None
+def evaluate_phase3(phase3_data):
+    """Evaluate H2, H3a, H3b, and Prompt Robustness on independent run-level means."""
+    by_cfg = {entry["config"]: entry for entry in phase3_data}
+    descriptives = []
 
-    with open(path, "r", encoding="utf-8") as f:
-        data = json.load(f)
+    for cfg, entry in by_cfg.items():
+        trials = entry.get("trials", [])
+        run_effs = [t["run_mean_efficiency"] for t in trials]
+        run_pays = [t["run_mean_payoff"] for t in trials]
 
-    print("\n" + "=" * 92)
-    print("PHASE 3 STATISTICAL EVALUATION (LLM Communication, Hybrid & Prompt Robustness)")
-    print("=" * 92)
-
-    lookup = {}
-    summary_rows = []
-    for entry in data:
-        cfg = entry["config"]
-        # Use round-level observations across all runs for statistical power when run count is small
-        round_effs = [
-            compute_eff(r["min_effort"])
-            for t in entry.get("trials", [{"transcript": entry["transcript"]}])
-            for r in t["transcript"]
-        ]
-        round_pays = [
-            statistics.mean(r["payoffs"].values())
-            for t in entry.get("trials", [{"transcript": entry["transcript"]}])
-            for r in t["transcript"]
-        ]
-        lookup[cfg] = {"eff": round_effs, "pay": round_pays}
-        s_eff = summarize_sample(round_effs)
-        s_pay = summarize_sample(round_pays)
-        print(
-            f"{cfg:<26} | n_rounds={s_eff['n']:<2} | Eff: {s_eff['mean']:.3f} ± {s_eff['sd']:.3f} | "
-            f"Payoff: {s_pay['mean']:+.2f} ± {s_pay['sd']:.2f}"
+        eff_desc = descriptive_stats(run_effs)
+        pay_desc = descriptive_stats(run_pays)
+        descriptives.append(
+            {
+                "config": cfg,
+                "hypothesis_role": entry.get("hypothesis_role", ""),
+                "efficiency": eff_desc,
+                "payoff": pay_desc,
+                "mean_consistency_pct": entry.get("summary", {}).get("mean_consistency_pct"),
+            }
         )
-        summary_rows.append({"config": cfg, "efficiency_stats": s_eff, "payoff_stats": s_pay})
 
-    pairs = [
-        ("LLM Neutral (With Comm)", "LLM Neutral (No Comm)", "H1: Communication Effect on Payoff"),
-        ("Hybrid (LLM+Rule)", "LLM Neutral (With Comm)", "H2: Hybrid vs. Pure LLM Payoff"),
-        ("Robustness: Named Game", "LLM Neutral (With Comm)", "H3: Prompt Framing Sensitivity (Robustness)"),
-    ]
-
-    print("\n--- Pairwise Mann-Whitney U Tests (Payoff Distributions) ---")
     pairwise_tests = []
-    for cfg_a, cfg_b, label in pairs:
-        if cfg_a in lookup and cfg_b in lookup:
-            res = mann_whitney_with_effect_size(lookup[cfg_a]["pay"], lookup[cfg_b]["pay"])
-            print(
-                f"{label:<44} | U={res['U_statistic']:>6.1f} | p={res['p_value']:<8.5f} | "
-                f"r={res['rank_biserial_r']:+.3f} ({res['effect_magnitude']})"
+
+    def add_pair(label, cfg_a, cfg_b):
+        if cfg_a in by_cfg and cfg_b in by_cfg:
+            trials_a = by_cfg[cfg_a]["trials"]
+            trials_b = by_cfg[cfg_b]["trials"]
+
+            pairwise_tests.append(
+                mann_whitney_test(
+                    label=label,
+                    group_a_name=cfg_a,
+                    values_a=[t["run_mean_efficiency"] for t in trials_a],
+                    group_b_name=cfg_b,
+                    values_b=[t["run_mean_efficiency"] for t in trials_b],
+                    metric_name="Normalized Efficiency",
+                )
             )
-            pairwise_tests.append({"hypothesis": label, "A": cfg_a, "B": cfg_b, **res})
+            pairwise_tests.append(
+                mann_whitney_test(
+                    label=label,
+                    group_a_name=cfg_a,
+                    values_a=[t["run_mean_payoff"] for t in trials_a],
+                    group_b_name=cfg_b,
+                    values_b=[t["run_mean_payoff"] for t in trials_b],
+                    metric_name="Mean Payoff",
+                )
+            )
 
-    return {"summaries": summary_rows, "pairwise_tests": pairwise_tests}
+    # H2: Pre-round Cheap Talk Communication
+    add_pair(
+        "H2: Cheap Talk Effect",
+        "LLM Neutral (With Comm)",
+        "LLM Neutral (No Comm)",
+    )
+
+    # H3a: Hybrid Bottleneck Vulnerability (2 Rigid Rule Cautious Agents)
+    add_pair(
+        "H3a: Hybrid Bottleneck Vulnerability",
+        "LLM Neutral (With Comm)",
+        "Hybrid (LLM+Rule)",
+    )
+
+    # H3b: Controlled Effort-Drop (Exogenous Shock at Round 4)
+    add_pair(
+        "H3b: Controlled Shock Impact",
+        "LLM Neutral (With Comm)",
+        "Controlled Shock (Drop at R4)",
+    )
+
+    # Robustness Check: Neutral Framing vs. Named Textbook Game
+    add_pair(
+        "Robustness: Neutral vs. Named Game",
+        "LLM Neutral (With Comm)",
+        "Robustness: Named Game",
+    )
+
+    # Within-Condition Pre-Shock (R1-R3) vs. Post-Shock (R5-R8) Recovery Test
+    shock_recovery_analysis = None
+    shock_cfg = "Controlled Shock (Drop at R4)"
+    if shock_cfg in by_cfg:
+        shock_trials = by_cfg[shock_cfg]["trials"]
+        pre_vals = [t["pre_shock_efficiency_r1_r3"] for t in shock_trials]
+        post_vals = [t["post_shock_efficiency_r5_r8"] for t in shock_trials]
+        w_stat, w_pval = stats.wilcoxon(pre_vals, post_vals, alternative="two-sided")
+        shock_recovery_analysis = {
+            "condition": shock_cfg,
+            "n_runs": len(shock_trials),
+            "pre_shock_mean_r1_r3": round(float(np.mean(pre_vals)), 4),
+            "post_shock_mean_r5_r8": round(float(np.mean(post_vals)), 4),
+            "wilcoxon_stat": round(float(w_stat), 4),
+            "p_value": round(float(w_pval), 5),
+            "recovered_to_pre_shock": bool(np.mean(post_vals) >= 0.9 * np.mean(pre_vals)),
+        }
+
+    return {
+        "unit_of_analysis": "Independent simulation run mean (n=10 runs per configuration)",
+        "descriptives": descriptives,
+        "pairwise_tests": pairwise_tests,
+        "shock_recovery_analysis": shock_recovery_analysis,
+    }
 
 
-def compute_eff(min_effort):
-    return (min_effort - 1) / 6.0
+def main():
+    os.makedirs("logs", exist_ok=True)
+    phase2_data = load_json(PHASE2_PATH)
+    phase3_data = load_json(PHASE3_PATH)
+
+    results = {
+        "phase2": evaluate_phase2(phase2_data),
+        "phase3": evaluate_phase3(phase3_data),
+    }
+
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
+        json.dump(results, f, indent=2)
+
+    print(f"[SUCCESS] Statistical evaluation saved to: {OUTPUT_PATH}\n")
+    print("=== PHASE 3 RUN-LEVEL HYPOTHESIS TESTS ===")
+    for row in results["phase3"]["pairwise_tests"]:
+        if row["Metric"] == "Normalized Efficiency":
+            print(
+                f"{row['Hypothesis / Test']:38s} | "
+                f"{row['Mean A']:.3f} vs {row['Mean B']:.3f} | "
+                f"U={row['U']:5.1f}, p={row['p_value']:.5f}, r={row['Effect Size (r)']:+.3f}"
+            )
 
 
 if __name__ == "__main__":
-    p2_stats = evaluate_phase2()
-    p3_stats = evaluate_phase3()
-
-    os.makedirs("logs", exist_ok=True)
-    with open("logs/statistical_evaluation.json", "w", encoding="utf-8") as f:
-        json.dump({"phase2": p2_stats, "phase3": p3_stats}, f, indent=2)
-    print("\n[SUCCESS] Full statistical test results saved to: logs/statistical_evaluation.json")
+    main()

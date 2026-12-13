@@ -133,7 +133,7 @@ tab1, tab2, tab3 = st.tabs(
     [
         "1. Phase 3: LLM Coordination & Chat Inspector",
         "2. Phase 2: Group Size Scaling (N=5, 10, 15)",
-        "3. Statistical Validation & Audit Logs",
+        "3. Phase 4: Statistical Validation & Audit Logs",
     ]
 )
 
@@ -147,13 +147,19 @@ with tab1:
             "Run `python src/phase3_orchestrator.py` or use 'Run Live Demo (Fast)' in the sidebar."
         )
     else:
-        config_names = [r["config"] for r in phase3_data]
-        selected_config = st.selectbox("Select Phase 3 Condition to Inspect", config_names)
-        selected_run = next(r for r in phase3_data if r["config"] == selected_config)
+        sel_col1, sel_col2 = st.columns([2, 1])
+        with sel_col1:
+            config_names = [r["config"] for r in phase3_data]
+            selected_config = st.selectbox("Select Phase 3 Condition to Inspect", config_names)
+            selected_run = next(r for r in phase3_data if r["config"] == selected_config)
 
         trials = selected_run.get("trials", [{"run_id": 1, "transcript": selected_run["transcript"]}])
-        run_ids = [t["run_id"] for t in trials]
-        selected_run_id = st.selectbox("Select Independent Run", run_ids, format_func=lambda x: f"Run {x} of {len(run_ids)}")
+        with sel_col2:
+            run_ids = [t["run_id"] for t in trials]
+            selected_run_id = st.selectbox(
+                "Select Independent Run", run_ids, format_func=lambda x: f"Run {x} of {len(run_ids)}"
+            )
+
         active_trial = next(t for t in trials if t["run_id"] == selected_run_id)
         transcript = active_trial["transcript"]
 
@@ -194,7 +200,8 @@ with tab1:
                 st.dataframe(comp_df, use_container_width=True, hide_index=True)
             with c2:
                 st.bar_chart(
-                    comp_df.set_index("Configuration")[["Mean Min Effort", "Mean Payoff"]]
+                    comp_df.set_index("Configuration")[["Mean Min Effort", "Mean Payoff"]],
+                    stack=False,
                 )
 
             st.divider()
@@ -280,7 +287,10 @@ with tab2:
     else:
         available_sizes = sorted(list({d["group_size"] for d in phase2_data}))
         selected_n = st.radio(
-            "Select Group Size (N)", available_sizes, horizontal=True, format_func=lambda n: f"N = {n} Agents"
+            "Select Group Size (N)",
+            available_sizes,
+            horizontal=True,
+            format_func=lambda n: f"N = {n} Agents",
         )
 
         subset_n = [d for d in phase2_data if d["group_size"] == selected_n]
@@ -299,7 +309,9 @@ with tab2:
         )
         st.dataframe(p2_table, use_container_width=True, hide_index=True)
 
-        st.markdown(f"**Mean Group Minimum Effort Trajectory Across 50 Rounds (N = {selected_n}, 30-Run Average)**")
+        st.markdown(
+            f"**Mean Group Minimum Effort Trajectory Across 50 Rounds (N = {selected_n}, 30-Run Average)**"
+        )
         traj_dict = {"Round": list(range(1, subset_n[0]["num_rounds"] + 1))}
         for d in subset_n:
             traj_dict[d["composition"]] = d["avg_min_effort_trajectory"]
@@ -318,10 +330,10 @@ with tab2:
         pivot_df = pd.DataFrame(pivot_rows).pivot(
             index="Composition", columns="Group Size", values="Normalized Efficiency"
         )
-        st.bar_chart(pivot_df)
+        st.bar_chart(pivot_df, stack=False)
 
 # ==============================================================================
-# TAB 3: STATISTICAL VALIDATION & FULL LLM AUDIT LOGS
+# TAB 3: PHASE 4 STATISTICAL VALIDATION & FULL LLM AUDIT LOGS
 # ==============================================================================
 with tab3:
     st.subheader("Non-Parametric Hypothesis Tests (Mann-Whitney U & Effect Sizes)")
